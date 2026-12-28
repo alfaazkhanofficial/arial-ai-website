@@ -1,86 +1,12 @@
-import fs from 'node:fs';
+import fs from 'node:fs/promises';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { DatabaseSync } from 'node:sqlite';
+import { get as getBlob, put as putBlob } from '@vercel/blob';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const dataDir = process.env.VERCEL ? '/tmp' : path.join(__dirname, 'data');
-fs.mkdirSync(dataDir, { recursive: true });
-
-export const db = new DatabaseSync(path.join(dataDir, 'arial.db'));
-
-db.exec(`
-  PRAGMA journal_mode = WAL;
-  PRAGMA foreign_keys = ON;
-
-  CREATE TABLE IF NOT EXISTS users (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    email TEXT UNIQUE NOT NULL,
-    name TEXT NOT NULL,
-    password_hash TEXT NOT NULL,
-    role TEXT NOT NULL DEFAULT 'user',
-    created_at TEXT NOT NULL
-  );
-
-  CREATE TABLE IF NOT EXISTS licenses (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    user_id INTEGER NOT NULL,
-    plan_code TEXT NOT NULL DEFAULT 'free',
-    plan_name TEXT NOT NULL DEFAULT 'Arial AI Gen 1 (Free)',
-    status TEXT NOT NULL DEFAULT 'active',
-    max_devices INTEGER NOT NULL DEFAULT 5,
-    created_at TEXT NOT NULL,
-    FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
-  );
-
-  CREATE TABLE IF NOT EXISTS devices (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    user_id INTEGER NOT NULL,
-    device_uuid TEXT NOT NULL,
-    device_name TEXT NOT NULL,
-    platform TEXT NOT NULL DEFAULT 'Windows 11 x64',
-    registered_at TEXT NOT NULL,
-    UNIQUE(user_id, device_uuid),
-    FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
-  );
-
-  CREATE TABLE IF NOT EXISTS releases (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    version TEXT UNIQUE NOT NULL,
-    release_date TEXT NOT NULL,
-    title TEXT NOT NULL,
-    summary TEXT NOT NULL,
-    download_url TEXT NOT NULL,
-    size TEXT NOT NULL DEFAULT '429MB',
-    platform TEXT NOT NULL DEFAULT 'Windows 10/11 x64',
-    is_latest INTEGER NOT NULL DEFAULT 0,
-    created_at TEXT NOT NULL
-  );
-
-  CREATE TABLE IF NOT EXISTS downloads (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    version TEXT NOT NULL,
-    platform TEXT NOT NULL,
-    user_agent TEXT,
-    referrer TEXT,
-    created_at TEXT NOT NULL
-  );
-
-  CREATE TABLE IF NOT EXISTS page_visits (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    path TEXT NOT NULL,
-    referrer TEXT,
-    user_agent TEXT,
-    created_at TEXT NOT NULL
-  );
-`);
-
-// Add role column safely if migrating an older arial.db
-const userCols = db.prepare('PRAGMA table_info(users)').all();
-if (!userCols.some((c) => c.name === 'role')) {
-  db.exec("ALTER TABLE users ADD COLUMN role TEXT NOT NULL DEFAULT 'user'");
-}
+const LOCAL_DB_PATH = path.join(__dirname, 'data', 'arial-db.json');
+const BLOB_PATHNAME = 'arial-db.json';
 
 export function hashPassword(password) {
   const salt = crypto.randomBytes(16).toString('hex');
@@ -97,41 +23,178 @@ export function verifyPassword(password, stored) {
   return crypto.timingSafeEqual(keyBuf, derived);
 }
 
-// Seed only the actual initial release (3.1.27) if releases table is empty
-const relCount = db.prepare('SELECT COUNT(*) AS cnt FROM releases').get();
-if (relCount && Number(relCount.cnt) === 0) {
+function createSeedState() {
   const now = new Date().toISOString();
-  db.prepare(
-    `INSERT INTO releases (version, release_date, title, summary, download_url, size, platform, is_latest, created_at)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`
-  ).run(
-    '3.1.27',
-    'December 2026',
-    'Arial AI Gen 1 — Version 3.1.27',
-    'Official Windows release of Arial AI Gen 1 by Alfaaz Khan. Includes Memory, Skills, Character, Agent Hub, Visual Hub, Voice & Notes, and Arial Remote companion support.',
-    'https://github.com/alfaazkhanofficial/arial/releases/latest/download/Arial-AI-Setup.exe',
-    '429MB',
-    'Windows 10/11 x64',
-    1,
-    now
-  );
+  const adminEmail = (process.env.ARIAL_ADMIN_EMAIL || 'alfaaz@arial.local').trim().toLowerCase();
+  const adminPassword = process.env.ARIAL_ADMIN_PASSWORD || 'Alfaaz@Admin2026';
+
+  return {
+    nextIds: {
+      users: 2,
+      licenses: 2,
+      devices: 1,
+      releases: 2,
+      downloads: 1,
+      page_visits: 1,
+    },
+    users: [
+      {
+        id: 1,
+        email: adminEmail,
+        name: 'Alfaaz Khan',
+        password_hash: hashPassword(adminPassword),
+        role: 'admin',
+        created_at: now,
+      },
+    ],
+    licenses: [
+      {
+        id: 1,
+        user_id: 1,
+        plan_code: 'free',
+        plan_name: 'Arial AI Gen 1 (Free)',
+        status: 'active',
+        max_devices: 5,
+        created_at: now,
+      },
+    ],
+    devices: [],
+    releases: [
+      {
+        id: 1,
+        version: '3.1.27',
+        release_date: 'December 2026',
+        title: 'Arial AI Gen 1 — Version 3.1.27',
+        summary:
+          'Official Windows release of Arial AI Gen 1 by Alfaaz Khan. Includes Memory, Skills, Character, Agent Hub, Visual Hub, Voice & Notes, and Arial Remote companion support.',
+        download_url:
+          'https://github.com/alfaazkhanofficial/arial/releases/latest/download/Arial-AI-Setup.exe',
+        size: '429MB',
+        platform: 'Windows 10/11 x64',
+        is_latest: 1,
+        created_at: now,
+      },
+    ],
+    downloads: [],
+    page_visits: [],
+  };
 }
 
-// Ensure an admin account exists (no demo button exposed on frontend)
-const adminEmail = (process.env.ARIAL_ADMIN_EMAIL || 'alfaaz@arial.local').trim().toLowerCase();
-const adminPassword = process.env.ARIAL_ADMIN_PASSWORD || 'Alfaaz@Admin2026';
-const existingAdmin = db.prepare("SELECT id FROM users WHERE role = 'admin' LIMIT 1").get();
-if (!existingAdmin) {
-  const now = new Date().toISOString();
-  const existingByEmail = db.prepare('SELECT id FROM users WHERE lower(email) = ?').get(adminEmail);
-  if (existingByEmail) {
-    db.prepare("UPDATE users SET role = 'admin' WHERE id = ?").run(existingByEmail.id);
-  } else {
-    const res = db
-      .prepare('INSERT INTO users (email, name, password_hash, role, created_at) VALUES (?, ?, ?, ?, ?)')
-      .run(adminEmail, 'Alfaaz Khan', hashPassword(adminPassword), 'admin', now);
-    db.prepare(
-      'INSERT INTO licenses (user_id, plan_code, plan_name, status, max_devices, created_at) VALUES (?, ?, ?, ?, ?, ?)'
-    ).run(Number(res.lastInsertRowid), 'free', 'Arial AI Gen 1 (Free)', 'active', 5, now);
+function normalizeState(raw) {
+  const base = createSeedState();
+  if (!raw || typeof raw !== 'object') return base;
+
+  const state = {
+    nextIds: { ...base.nextIds, ...(raw.nextIds || {}) },
+    users: Array.isArray(raw.users) ? raw.users : base.users,
+    licenses: Array.isArray(raw.licenses) ? raw.licenses : base.licenses,
+    devices: Array.isArray(raw.devices) ? raw.devices : [],
+    releases: Array.isArray(raw.releases) ? raw.releases : base.releases,
+    downloads: Array.isArray(raw.downloads) ? raw.downloads : [],
+    page_visits: Array.isArray(raw.page_visits) ? raw.page_visits : [],
+  };
+
+  // Ensure an admin account always exists
+  if (!state.users.some((u) => u.role === 'admin')) {
+    const adminEmail = (process.env.ARIAL_ADMIN_EMAIL || 'alfaaz@arial.local').trim().toLowerCase();
+    const adminPassword = process.env.ARIAL_ADMIN_PASSWORD || 'Alfaaz@Admin2026';
+    const existing = state.users.find((u) => String(u.email || '').toLowerCase() === adminEmail);
+    if (existing) {
+      existing.role = 'admin';
+    } else {
+      const now = new Date().toISOString();
+      const id = state.nextIds.users++;
+      state.users.push({
+        id,
+        email: adminEmail,
+        name: 'Alfaaz Khan',
+        password_hash: hashPassword(adminPassword),
+        role: 'admin',
+        created_at: now,
+      });
+      state.licenses.push({
+        id: state.nextIds.licenses++,
+        user_id: id,
+        plan_code: 'free',
+        plan_name: 'Arial AI Gen 1 (Free)',
+        status: 'active',
+        max_devices: 5,
+        created_at: now,
+      });
+    }
   }
+
+  return state;
+}
+
+function hasBlobToken() {
+  return Boolean(process.env.BLOB_READ_WRITE_TOKEN);
+}
+
+async function readRawFromStore() {
+  if (hasBlobToken()) {
+    try {
+      const res = await getBlob(BLOB_PATHNAME, { access: 'private', useCache: false });
+      if (!res || res.statusCode !== 200 || !res.stream) return null;
+      return await new Response(res.stream).json();
+    } catch (err) {
+      if (err && (err.name === 'BlobNotFoundError' || err.code === 'not_found')) {
+        return null;
+      }
+      throw err;
+    }
+  }
+
+  try {
+    const raw = await fs.readFile(LOCAL_DB_PATH, 'utf8');
+    return JSON.parse(raw);
+  } catch (err) {
+    if (err && err.code === 'ENOENT') return null;
+    throw err;
+  }
+}
+
+async function writeRawToStore(state) {
+  const payload = JSON.stringify(state);
+  if (hasBlobToken()) {
+    await putBlob(BLOB_PATHNAME, payload, {
+      access: 'private',
+      allowOverwrite: true,
+      addRandomSuffix: false,
+      contentType: 'application/json',
+    });
+    return;
+  }
+
+  await fs.mkdir(path.dirname(LOCAL_DB_PATH), { recursive: true });
+  await fs.writeFile(LOCAL_DB_PATH, payload, 'utf8');
+}
+
+let writeQueue = Promise.resolve();
+
+export async function readState() {
+  const raw = await readRawFromStore();
+  if (!raw) {
+    const seed = createSeedState();
+    await writeRawToStore(seed);
+    return seed;
+  }
+  return normalizeState(raw);
+}
+
+export function mutateState(updater) {
+  const run = async () => {
+    const raw = await readRawFromStore();
+    const state = raw ? normalizeState(raw) : createSeedState();
+    const result = await updater(state);
+    await writeRawToStore(state);
+    return result;
+  };
+  const next = writeQueue.then(run, run);
+  writeQueue = next.catch(() => {});
+  return next;
+}
+
+export function storageMode() {
+  return hasBlobToken() ? 'vercel-blob' : 'local-json';
 }

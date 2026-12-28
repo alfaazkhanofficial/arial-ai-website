@@ -1,11 +1,20 @@
 import crypto from 'node:crypto';
 import { Readable } from 'node:stream';
 import express from 'express';
-import { db, hashPassword, verifyPassword } from './db.mjs';
+import { hashPassword, mutateState, readState, storageMode, verifyPassword } from './db.mjs';
 import { requireAdmin, requireAuth, signToken } from './auth.mjs';
 
 function sanitizeEmail(email) {
   return String(email || '').trim().toLowerCase();
+}
+
+function sortReleases(releases) {
+  return [...releases].sort((a, b) => {
+    if (Number(b.is_latest) !== Number(a.is_latest)) {
+      return Number(b.is_latest) - Number(a.is_latest);
+    }
+    return Number(b.id) - Number(a.id);
+  });
 }
 
 export const app = express();
@@ -16,6 +25,7 @@ app.get('/api/health', (_req, res) => {
   res.json({
     ok: true,
     service: 'arial-backend',
+    storage: storageMode(),
     founder: 'Alfaaz Khan',
     generation: 'Gen 1',
     repo: 'https://github.com/alfaazkhanofficial/arial',
@@ -25,9 +35,10 @@ app.get('/api/health', (_req, res) => {
 });
 
 // Public Releases (managed solely via Admin panel)
-app.get('/api/releases', (_req, res) => {
-  const releases = db.prepare('SELECT * FROM releases ORDER BY is_latest DESC, id DESC').all();
-  const latest = releases.find((r) => r.is_latest === 1) || releases[0] || null;
+app.get('/api/releases', async (_req, res) => {
+  const state = await readState();
+  const releases = sortReleases(state.releases);
+  const latest = releases.find((r) => Number(r.is_latest) === 1) || releases[0] || null;
   res.json({
     success: true,
     product: 'Arial AI',
@@ -41,7 +52,9 @@ app.get('/api/releases', (_req, res) => {
 
 // Direct installer download stream (no page redirect)
 app.get('/api/download/latest', async (_req, res) => {
-  const latest = db.prepare('SELECT * FROM releases ORDER BY is_latest DESC, id DESC LIMIT 1').get();
+  const state = await readState();
+  const releases = sortReleases(state.releases);
+  const latest = releases.find((r) => Number(r.is_latest) === 1) || releases[0] || null;
   const version = latest?.version || '3.1.27';
   const targetUrl =
     latest?.download_url ||
@@ -72,36 +85,49 @@ app.get('/api/download/latest', async (_req, res) => {
 });
 
 // Track real installer download
-app.post('/api/downloads/track', (req, res) => {
+app.post('/api/downloads/track', async (req, res) => {
   const version = String(req.body?.version || '3.1.27').trim().slice(0, 32);
   const platform = String(req.body?.platform || 'Windows 10/11 x64').trim().slice(0, 64);
   const userAgent = String(req.headers['user-agent'] || '').slice(0, 300);
   const referrer = String(req.body?.referrer || req.headers.referer || '').slice(0, 300);
   const now = new Date().toISOString();
 
-  db.prepare(
-    'INSERT INTO downloads (version, platform, user_agent, referrer, created_at) VALUES (?, ?, ?, ?, ?)'
-  ).run(version, platform, userAgent, referrer, now);
+  await mutateState((state) => {
+    state.downloads.push({
+      id: state.nextIds.downloads++,
+      version,
+      platform,
+      user_agent: userAgent,
+      referrer,
+      created_at: now,
+    });
+  });
 
   res.status(201).json({ success: true });
 });
 
 // Track real page visit
-app.post('/api/analytics/visit', (req, res) => {
+app.post('/api/analytics/visit', async (req, res) => {
   const visitPath = String(req.body?.path || '/').trim().slice(0, 200);
   const referrer = String(req.body?.referrer || '').slice(0, 300);
   const userAgent = String(req.headers['user-agent'] || '').slice(0, 300);
   const now = new Date().toISOString();
 
-  db.prepare(
-    'INSERT INTO page_visits (path, referrer, user_agent, created_at) VALUES (?, ?, ?, ?)'
-  ).run(visitPath, referrer, userAgent, now);
+  await mutateState((state) => {
+    state.page_visits.push({
+      id: state.nextIds.page_visits++,
+      path: visitPath,
+      referrer,
+      user_agent: userAgent,
+      created_at: now,
+    });
+  });
 
   res.status(201).json({ success: true });
 });
 
 // Auth: Register
-app.post('/api/auth/register', (req, res) => {
+app.post('/api/auth/register', async (req, res) => {
   const name = String(req.body?.name || '').trim();
   const email = sanitizeEmail(req.body?.email);
   const password = String(req.body?.password || '');
@@ -113,34 +139,52 @@ app.post('/api/auth/register', (req, res) => {
     });
   }
 
-  const existing = db.prepare('SELECT id FROM users WHERE lower(email) = ?').get(email);
-  if (existing) {
+  const outcome = await mutateState((state) => {
+    const existing = state.users.find((u) => sanitizeEmail(u.email) === email);
+    if (existing) {
+      return { conflict: true };
+    }
+
+    const now = new Date().toISOString();
+    const userId = state.nextIds.users++;
+    state.users.push({
+      id: userId,
+      email,
+      name,
+      password_hash: hashPassword(password),
+      role: 'user',
+      created_at: now,
+    });
+    state.licenses.push({
+      id: state.nextIds.licenses++,
+      user_id: userId,
+      plan_code: 'free',
+      plan_name: 'Arial AI Gen 1 (Free)',
+      status: 'active',
+      max_devices: 5,
+      created_at: now,
+    });
+
+    return { conflict: false, userId, now };
+  });
+
+  if (outcome.conflict) {
     return res.status(409).json({
       success: false,
       error: 'An account with that email already exists. Please sign in instead.',
     });
   }
 
-  const now = new Date().toISOString();
-  const result = db
-    .prepare('INSERT INTO users (email, name, password_hash, role, created_at) VALUES (?, ?, ?, ?, ?)')
-    .run(email, name, hashPassword(password), 'user', now);
-  const userId = Number(result.lastInsertRowid);
-
-  db.prepare(
-    'INSERT INTO licenses (user_id, plan_code, plan_name, status, max_devices, created_at) VALUES (?, ?, ?, ?, ?, ?)'
-  ).run(userId, 'free', 'Arial AI Gen 1 (Free)', 'active', 5, now);
-
-  const token = signToken({ userId, email, name, role: 'user' });
+  const token = signToken({ userId: outcome.userId, email, name, role: 'user' });
   return res.status(201).json({
     success: true,
     token,
-    user: { id: userId, email, name, role: 'user', createdAt: now },
+    user: { id: outcome.userId, email, name, role: 'user', createdAt: outcome.now },
   });
 });
 
 // Auth: Login
-app.post('/api/auth/login', (req, res) => {
+app.post('/api/auth/login', async (req, res) => {
   const email = sanitizeEmail(req.body?.email);
   const password = String(req.body?.password || '');
 
@@ -148,7 +192,8 @@ app.post('/api/auth/login', (req, res) => {
     return res.status(400).json({ success: false, error: 'Email and password are required.' });
   }
 
-  const user = db.prepare('SELECT * FROM users WHERE lower(email) = ?').get(email);
+  const state = await readState();
+  const user = state.users.find((u) => sanitizeEmail(u.email) === email);
   if (!user || !verifyPassword(password, user.password_hash)) {
     return res.status(401).json({ success: false, error: 'Invalid email or password.' });
   }
@@ -162,10 +207,9 @@ app.post('/api/auth/login', (req, res) => {
 });
 
 // Auth: Current session user
-app.get('/api/auth/me', requireAuth, (req, res) => {
-  const user = db
-    .prepare('SELECT id, email, name, role, created_at FROM users WHERE id = ?')
-    .get(req.user.userId);
+app.get('/api/auth/me', requireAuth, async (req, res) => {
+  const state = await readState();
+  const user = state.users.find((u) => Number(u.id) === Number(req.user.userId));
   if (!user) {
     return res.status(404).json({ success: false, error: 'User not found.' });
   }
@@ -176,23 +220,22 @@ app.get('/api/auth/me', requireAuth, (req, res) => {
 });
 
 // Account Dashboard
-app.get('/api/account/me', requireAuth, (req, res) => {
-  const user = db
-    .prepare('SELECT id, email, name, role, created_at FROM users WHERE id = ?')
-    .get(req.user.userId);
+app.get('/api/account/me', requireAuth, async (req, res) => {
+  const state = await readState();
+  const user = state.users.find((u) => Number(u.id) === Number(req.user.userId));
   if (!user) {
     return res.status(404).json({ success: false, error: 'Account not found.' });
   }
 
-  const licenses = db
-    .prepare('SELECT * FROM licenses WHERE user_id = ? ORDER BY id DESC')
-    .all(user.id);
+  const licenses = state.licenses
+    .filter((l) => Number(l.user_id) === Number(user.id))
+    .sort((a, b) => Number(b.id) - Number(a.id));
   const activeLicense = licenses.find((l) => l.status === 'active') || null;
   const maxDevices = activeLicense ? Number(activeLicense.max_devices) : 5;
 
-  const devices = db
-    .prepare('SELECT * FROM devices WHERE user_id = ? ORDER BY id DESC')
-    .all(user.id);
+  const devices = state.devices
+    .filter((d) => Number(d.user_id) === Number(user.id))
+    .sort((a, b) => Number(b.id) - Number(a.id));
 
   res.json({
     success: true,
@@ -211,57 +254,74 @@ app.get('/api/account/me', requireAuth, (req, res) => {
 });
 
 // Register device
-app.post('/api/account/devices/register', requireAuth, (req, res) => {
+app.post('/api/account/devices/register', requireAuth, async (req, res) => {
   const deviceName = String(req.body?.deviceName || '').trim() || 'Windows PC';
   const platform = String(req.body?.platform || '').trim() || 'Windows 11 x64';
 
-  const activeLicense = db
-    .prepare("SELECT * FROM licenses WHERE user_id = ? AND status = 'active' ORDER BY id DESC LIMIT 1")
-    .get(req.user.userId);
-  const maxDevices = activeLicense ? Number(activeLicense.max_devices) : 5;
+  const outcome = await mutateState((state) => {
+    const licenses = state.licenses
+      .filter((l) => Number(l.user_id) === Number(req.user.userId) && l.status === 'active')
+      .sort((a, b) => Number(b.id) - Number(a.id));
+    const activeLicense = licenses[0] || null;
+    const maxDevices = activeLicense ? Number(activeLicense.max_devices) : 5;
 
-  const devices = db.prepare('SELECT * FROM devices WHERE user_id = ?').all(req.user.userId);
-  if (devices.length >= maxDevices) {
+    const userDevices = state.devices.filter((d) => Number(d.user_id) === Number(req.user.userId));
+    if (userDevices.length >= maxDevices) {
+      return { limitReached: true, maxDevices };
+    }
+
+    const now = new Date().toISOString();
+    state.devices.push({
+      id: state.nextIds.devices++,
+      user_id: req.user.userId,
+      device_uuid: crypto.randomUUID(),
+      device_name: deviceName,
+      platform,
+      registered_at: now,
+    });
+
+    const updated = state.devices
+      .filter((d) => Number(d.user_id) === Number(req.user.userId))
+      .sort((a, b) => Number(b.id) - Number(a.id));
+    return { limitReached: false, devices: updated };
+  });
+
+  if (outcome.limitReached) {
     return res.status(409).json({
       success: false,
-      error: `Device limit reached (${maxDevices}). Remove an existing device first.`,
+      error: `Device limit reached (${outcome.maxDevices}). Remove an existing device first.`,
     });
   }
 
-  const now = new Date().toISOString();
-  const deviceUuid = crypto.randomUUID();
-  db.prepare(
-    'INSERT INTO devices (user_id, device_uuid, device_name, platform, registered_at) VALUES (?, ?, ?, ?, ?)'
-  ).run(req.user.userId, deviceUuid, deviceName, platform, now);
-
-  const updated = db
-    .prepare('SELECT * FROM devices WHERE user_id = ? ORDER BY id DESC')
-    .all(req.user.userId);
-  res.status(201).json({ success: true, devices: updated });
+  res.status(201).json({ success: true, devices: outcome.devices });
 });
 
 // Remove device
-app.post('/api/account/devices/remove', requireAuth, (req, res) => {
+app.post('/api/account/devices/remove', requireAuth, async (req, res) => {
   const deviceUuid = String(req.body?.deviceUuid || '').trim();
   if (!deviceUuid) {
     return res.status(400).json({ success: false, error: 'deviceUuid is required.' });
   }
-  db.prepare('DELETE FROM devices WHERE user_id = ? AND device_uuid = ?').run(
-    req.user.userId,
-    deviceUuid
-  );
-  const updated = db
-    .prepare('SELECT * FROM devices WHERE user_id = ? ORDER BY id DESC')
-    .all(req.user.userId);
-  res.json({ success: true, devices: updated });
+
+  const devices = await mutateState((state) => {
+    state.devices = state.devices.filter(
+      (d) => !(Number(d.user_id) === Number(req.user.userId) && d.device_uuid === deviceUuid)
+    );
+    return state.devices
+      .filter((d) => Number(d.user_id) === Number(req.user.userId))
+      .sort((a, b) => Number(b.id) - Number(a.id));
+  });
+
+  res.json({ success: true, devices });
 });
 
 // Admin Login
-app.post('/api/admin/login', (req, res) => {
+app.post('/api/admin/login', async (req, res) => {
   const email = sanitizeEmail(req.body?.email);
   const password = String(req.body?.password || '');
 
-  const user = db.prepare("SELECT * FROM users WHERE lower(email) = ? AND role = 'admin'").get(email);
+  const state = await readState();
+  const user = state.users.find((u) => sanitizeEmail(u.email) === email && u.role === 'admin');
   if (!user || !verifyPassword(password, user.password_hash)) {
     return res.status(401).json({ success: false, error: 'Invalid administrator credentials.' });
   }
@@ -275,33 +335,60 @@ app.post('/api/admin/login', (req, res) => {
 });
 
 // Admin Overview
-app.get('/api/admin/overview', requireAdmin, (_req, res) => {
-  const totalDownloads = Number(db.prepare('SELECT COUNT(*) AS cnt FROM downloads').get()?.cnt || 0);
+app.get('/api/admin/overview', requireAdmin, async (_req, res) => {
+  const state = await readState();
+
+  const totalDownloads = state.downloads.length;
   const todayPrefix = new Date().toISOString().slice(0, 10);
-  const downloadsToday = Number(
-    db.prepare('SELECT COUNT(*) AS cnt FROM downloads WHERE created_at LIKE ?').get(`${todayPrefix}%`)?.cnt || 0
-  );
-  const downloadsByVersion = db
-    .prepare('SELECT version, COUNT(*) AS count FROM downloads GROUP BY version ORDER BY count DESC')
-    .all();
-  const recentDownloads = db
-    .prepare('SELECT id, version, platform, referrer, created_at FROM downloads ORDER BY id DESC LIMIT 25')
-    .all();
+  const downloadsToday = state.downloads.filter((d) =>
+    String(d.created_at || '').startsWith(todayPrefix)
+  ).length;
 
-  const totalVisits = Number(db.prepare('SELECT COUNT(*) AS cnt FROM page_visits').get()?.cnt || 0);
-  const visitsByPath = db
-    .prepare('SELECT path, COUNT(*) AS count FROM page_visits GROUP BY path ORDER BY count DESC LIMIT 15')
-    .all();
+  const versionMap = new Map();
+  for (const d of state.downloads) {
+    versionMap.set(d.version, (versionMap.get(d.version) || 0) + 1);
+  }
+  const downloadsByVersion = Array.from(versionMap.entries())
+    .map(([version, count]) => ({ version, count }))
+    .sort((a, b) => b.count - a.count);
 
-  const users = db
-    .prepare('SELECT id, name, email, role, created_at FROM users ORDER BY id DESC')
-    .all();
-  const devices = db
-    .prepare(
-      'SELECT d.id, d.device_name, d.platform, d.registered_at, u.email AS user_email FROM devices d LEFT JOIN users u ON u.id = d.user_id ORDER BY d.id DESC'
-    )
-    .all();
-  const releases = db.prepare('SELECT * FROM releases ORDER BY is_latest DESC, id DESC').all();
+  const recentDownloads = [...state.downloads]
+    .sort((a, b) => Number(b.id) - Number(a.id))
+    .slice(0, 25)
+    .map(({ id, version, platform, referrer, created_at }) => ({
+      id,
+      version,
+      platform,
+      referrer,
+      created_at,
+    }));
+
+  const totalVisits = state.page_visits.length;
+  const pathMap = new Map();
+  for (const v of state.page_visits) {
+    pathMap.set(v.path, (pathMap.get(v.path) || 0) + 1);
+  }
+  const visitsByPath = Array.from(pathMap.entries())
+    .map(([visitPath, count]) => ({ path: visitPath, count }))
+    .sort((a, b) => b.count - a.count)
+    .slice(0, 15);
+
+  const users = [...state.users]
+    .sort((a, b) => Number(b.id) - Number(a.id))
+    .map(({ id, name, email, role, created_at }) => ({ id, name, email, role, created_at }));
+
+  const userEmailById = new Map(state.users.map((u) => [Number(u.id), u.email]));
+  const devices = [...state.devices]
+    .sort((a, b) => Number(b.id) - Number(a.id))
+    .map((d) => ({
+      id: d.id,
+      device_name: d.device_name,
+      platform: d.platform,
+      registered_at: d.registered_at,
+      user_email: userEmailById.get(Number(d.user_id)) || '',
+    }));
+
+  const releases = sortReleases(state.releases);
 
   res.json({
     success: true,
@@ -323,7 +410,7 @@ app.get('/api/admin/overview', requireAdmin, (_req, res) => {
 });
 
 // Admin Create Release
-app.post('/api/admin/releases', requireAdmin, (req, res) => {
+app.post('/api/admin/releases', requireAdmin, async (req, res) => {
   const version = String(req.body?.version || '').trim();
   const releaseDate =
     String(req.body?.releaseDate || '').trim() ||
@@ -344,40 +431,67 @@ app.post('/api/admin/releases', requireAdmin, (req, res) => {
     });
   }
 
-  const existing = db.prepare('SELECT id FROM releases WHERE version = ?').get(version);
-  if (existing) {
+  const outcome = await mutateState((state) => {
+    if (state.releases.some((r) => r.version === version)) {
+      return { conflict: true };
+    }
+
+    if (isLatest === 1) {
+      for (const r of state.releases) {
+        r.is_latest = 0;
+      }
+    }
+
+    const now = new Date().toISOString();
+    const created = {
+      id: state.nextIds.releases++,
+      version,
+      release_date: releaseDate,
+      title,
+      summary,
+      download_url: downloadUrl,
+      size,
+      platform,
+      is_latest: isLatest,
+      created_at: now,
+    };
+    state.releases.push(created);
+    return { conflict: false, release: created };
+  });
+
+  if (outcome.conflict) {
     return res.status(409).json({
       success: false,
       error: `Version ${version} already exists.`,
     });
   }
 
-  if (isLatest === 1) {
-    db.prepare('UPDATE releases SET is_latest = 0').run();
-  }
-
-  const now = new Date().toISOString();
-  const result = db
-    .prepare(
-      `INSERT INTO releases (version, release_date, title, summary, download_url, size, platform, is_latest, created_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`
-    )
-    .run(version, releaseDate, title, summary, downloadUrl, size, platform, isLatest, now);
-
-  const created = db.prepare('SELECT * FROM releases WHERE id = ?').get(Number(result.lastInsertRowid));
-  res.status(201).json({ success: true, release: created });
+  res.status(201).json({ success: true, release: outcome.release });
 });
 
 // Admin Delete Release
-app.delete('/api/admin/releases/:id', requireAdmin, (req, res) => {
+app.delete('/api/admin/releases/:id', requireAdmin, async (req, res) => {
   const id = Number(req.params.id);
   if (!Number.isFinite(id)) {
     return res.status(400).json({ success: false, error: 'Invalid release ID.' });
   }
-  db.prepare('DELETE FROM releases WHERE id = ?').run(id);
-  const releases = db.prepare('SELECT * FROM releases ORDER BY is_latest DESC, id DESC').all();
-  if (releases.length > 0 && !releases.some((r) => r.is_latest === 1)) {
-    db.prepare('UPDATE releases SET is_latest = 1 WHERE id = ?').run(releases[0].id);
-  }
-  res.json({ success: true, releases: db.prepare('SELECT * FROM releases ORDER BY is_latest DESC, id DESC').all() });
+
+  const releases = await mutateState((state) => {
+    state.releases = state.releases.filter((r) => Number(r.id) !== id);
+    const sorted = sortReleases(state.releases);
+    if (sorted.length > 0 && !sorted.some((r) => Number(r.is_latest) === 1)) {
+      sorted[0].is_latest = 1;
+    }
+    return sorted;
+  });
+
+  res.json({ success: true, releases });
+});
+
+app.use((err, _req, res, _next) => {
+  console.error('Arial backend error:', err);
+  res.status(500).json({
+    success: false,
+    error: err instanceof Error ? err.message : 'Internal server error.',
+  });
 });
