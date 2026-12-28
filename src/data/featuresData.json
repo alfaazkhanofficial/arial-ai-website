@@ -1,0 +1,284 @@
+[
+  {
+    "slug": "voice-control",
+    "metaTitle": "Voice Control for PC: Talk to Your PC, It Talks Back",
+    "metaDescription": "Talk to your PC like a person. Arial AI is a Windows AI character that answers in its own voice, remembers you and can open apps or play music on request.",
+    "eyebrow": "Voice Control",
+    "h1Top": "Talk to your PC.",
+    "h1Highlight": "It talks back.",
+    "subtitle": "No menus, no typing, no phrases to memorize. Just talk — and a character with its own voice and personality answers. Ask it to open an app or play a song, and it does that too.",
+    "definition": "Arial AI voice control means you talk to your Windows PC the way you would talk to a person, and an AI character answers out loud in its own voice. It holds a real conversation, remembers you, and can also handle everyday things on your PC when you ask — opening apps, playing music, looking something up or finding a file.",
+    "screenshot": "/arial-interface-real.jpg",
+    "screenshotAlt": "Arial AI sci-fi interface on Windows, listening and answering by voice",
+    "capabilities": [
+      {
+        "icon": "Mic",
+        "title": "Just talk",
+        "text": "No commands to learn. Speak naturally, change your mind mid-sentence, joke around — it follows you like a person sitting next to you would."
+      },
+      {
+        "icon": "Sparkles",
+        "title": "It answers in character",
+        "text": "It replies out loud as a character — an assistant, a mentor, a best friend, or one you create. The same voice and personality every time you come back."
+      },
+      {
+        "icon": "Cpu",
+        "title": "It remembers you",
+        "text": "Your name, what you talked about, what matters to you. Conversations feel like they carry on, not like they start from zero."
+      },
+      {
+        "icon": "AppWindow",
+        "title": "Open things by voice",
+        "text": "\"Open Spotify\", \"launch Steam\", \"close Chrome\" — the small stuff, without reaching for the mouse."
+      },
+      {
+        "icon": "Globe2",
+        "title": "Look things up",
+        "text": "Ask a question, open a site or play a YouTube video. It answers out loud or brings it up on screen."
+      },
+      {
+        "icon": "MessageSquare",
+        "title": "Quick messages",
+        "text": "Dictate a short WhatsApp message and send it without leaving what you are doing — or gaming."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Install Arial AI",
+        "text": "Download for Windows 10/11 and run the installer — about two minutes, no technical setup."
+      },
+      {
+        "title": "Pick your character",
+        "text": "Choose who you want to talk to and allow the microphone once. A built-in laptop mic works fine."
+      },
+      {
+        "title": "Say hello",
+        "text": "Start talking. Ask how it is doing, or ask it to put on some music. That's the whole learning curve."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I control my PC with my voice?",
+        "a": "Yes, for everyday things. You talk naturally and Arial AI can open apps, play music, look things up and handle small file tasks on Windows 10 or 11. It is built first as a character you talk to — not as a tool for long or bulk jobs."
+      },
+      {
+        "q": "Is this like Cortana or Windows Speech Recognition?",
+        "a": "No. Windows Speech Recognition types what you say, and Cortana was retired. Arial AI is a character with its own voice and personality: you have a conversation with it, it remembers you, and it can do small things on your PC when you ask — all inside a cinematic sci-fi interface."
+      },
+      {
+        "q": "Does voice control run on my local PC?",
+        "a": "Partly. Actions like opening an app or finding a file happen on your PC, but understanding what you say and answering in voice is done by cloud AI, so an internet connection is required. On a monthly plan your voice goes through our servers to the AI; on Lifetime it goes straight to your own AI provider. We do not keep recordings."
+      },
+      {
+        "q": "What microphone do I need?",
+        "a": "Any microphone works — built-in laptop mics included. A headset improves accuracy in loud rooms but is not required."
+      },
+      {
+        "q": "Which languages are supported?",
+        "a": "You can talk in English or in everyday Hindi-Urdu, including Roman Urdu/Hindi mixed with English, and the character can answer in the same mix."
+      }
+    ],
+    "related": [
+      {
+        "to": "/features/desktop-automation",
+        "label": "Everyday Help"
+      },
+      {
+        "to": "/features/offline-private",
+        "label": "Privacy & Control"
+      },
+      {
+        "to": "/ai-character-for-pc",
+        "label": "The Arial Experience"
+      }
+    ]
+  },
+  {
+    "slug": "desktop-automation",
+    "metaTitle": "Everyday Help by Voice: Apps, Music, Files | Arial AI",
+    "metaDescription": "Ask Arial AI to open apps, play music, look things up or find a file. Small everyday help by voice on Windows, from a character, not a business tool.",
+    "eyebrow": "Everyday Help",
+    "h1Top": "Everyday help,",
+    "h1Highlight": "just by asking.",
+    "subtitle": "Arial is a character first — someone to talk to. But ask it to open an app, play a song, look something up or find a file, and it takes care of it right there on your PC. The small things, done by voice.",
+    "definition": "Arial AI can do everyday things on your Windows PC when you ask out loud: open and close apps, play music or a YouTube video, look something up, create or find a folder, check what is slowing your PC, or send a quick WhatsApp message. Each ask takes seconds to about a minute. It is not built for bulk file processing, business workflows or long unattended jobs — for those, dedicated automation software or a work assistant like ChatGPT or Claude is the better fit.",
+    "screenshot": "/arial-interface-real.jpg",
+    "screenshotAlt": "Arial AI sci-fi interface on Windows, helping with an everyday request by voice",
+    "capabilities": [
+      {
+        "icon": "AppWindow",
+        "title": "Apps on request",
+        "text": "\"Open Spotify\", \"close all Chrome windows\", \"launch Steam\" — the everyday stuff, without reaching for the mouse."
+      },
+      {
+        "icon": "Globe2",
+        "title": "Music, videos and answers",
+        "text": "Play a song or a YouTube video, open a site, or look something up. It answers out loud or brings it up on screen."
+      },
+      {
+        "icon": "FolderCog",
+        "title": "Folders and files",
+        "text": "Create a folder, find a file you saved last week, open a project. Small, single asks — not mass reorganizing."
+      },
+      {
+        "icon": "Gauge",
+        "title": "How is my PC doing?",
+        "text": "Ask about battery, RAM or storage, or what is slowing things down, and get a spoken answer."
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Checks before anything risky",
+        "text": "Before deleting or changing something important, it asks you first. You stay in charge, and you can stop it at any time."
+      },
+      {
+        "icon": "Sparkles",
+        "title": "Honest about its limits",
+        "text": "It is made for everyday moments, not bulk jobs. Hundreds of files, business workflows or work that runs for hours belong in dedicated automation tools."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Just ask",
+        "text": "\"Open YouTube and play some lo-fi.\" Say it the way you would say it to a friend."
+      },
+      {
+        "title": "Watch it happen",
+        "text": "Arial tells you what it is doing while it does it, right there on your screen. Anything risky waits for your OK."
+      },
+      {
+        "title": "Carry on talking",
+        "text": "When it is done, the conversation simply continues. No dashboards, no reports to read."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What can Arial AI do on my PC?",
+        "a": "Everyday things, by voice: open and close apps, play music or videos, open websites and look things up, create or find folders and files, tell you how your PC is doing, and send a quick WhatsApp message. Each one is a single ask that takes seconds to about a minute."
+      },
+      {
+        "q": "Is Arial AI a desktop automation tool?",
+        "a": "No. Arial is an experience first — an AI character that lives on your PC, talks with you and remembers you. Helping around the PC is something it can do, not what it is built around. If you need bulk file processing, scheduled business tasks or long unattended jobs, a dedicated automation tool will serve you better."
+      },
+      {
+        "q": "Can it handle my work or business tasks?",
+        "a": "It is not designed for that. For writing, research, coding or business workflows, a work assistant like ChatGPT or Claude is the better fit — plenty of Arial owners use both. Arial is for how it feels to have someone living in your PC."
+      },
+      {
+        "q": "Is it safe to let it use my computer?",
+        "a": "It runs with normal user permissions like any Windows app, checks with you before risky steps, and you can stop it at any time."
+      },
+      {
+        "q": "Does it work with any Windows app?",
+        "a": "It can open, close and switch between any installed app. Inside apps it is best at simple things — it is not built to operate complex software for you step by step."
+      }
+    ],
+    "related": [
+      {
+        "to": "/features/voice-control",
+        "label": "Voice Control"
+      },
+      {
+        "to": "/ai-character-for-pc",
+        "label": "The Arial Experience"
+      },
+      {
+        "to": "/use-cases",
+        "label": "Use Cases"
+      }
+    ]
+  },
+  {
+    "slug": "offline-private",
+    "metaTitle": "Arial AI Privacy: What Stays on Your PC, What Goes to AI",
+    "metaDescription": "Plain answers about Arial AI and your data: what stays on your PC, what is sent to the AI, what we keep, and the Awareness, camera and memory switches.",
+    "eyebrow": "Privacy & Control",
+    "h1Top": "Clear about",
+    "h1Highlight": "your data.",
+    "subtitle": "Arial is a character that talks with you, so what you say has to reach an AI to be answered. Here is exactly what stays on your PC, what goes to the AI, and what you can switch off.",
+    "definition": "Arial AI runs its AI in the cloud: on a monthly plan your requests go through our servers to the AI model, and on Lifetime they go straight to your own AI provider. Your files, Arial's memory of your conversations and your Face Lock data stay on your PC. What you say or type, and anything you ask Arial to look at or read, is sent to the AI so it can answer. We keep no voice recordings, we never sell your data, and we never use it to train AI models.",
+    "screenshot": "/arial-interface-real.jpg",
+    "screenshotAlt": "Arial AI sci-fi interface on a Windows PC",
+    "capabilities": [
+      {
+        "icon": "FileLock2",
+        "title": "Your files stay on your PC",
+        "text": "Arial opens, finds and moves files on your PC without uploading them. Only when you ask it to read a file, or attach one, is the part it needs sent to the AI with your request."
+      },
+      {
+        "icon": "Network",
+        "title": "The AI runs in the cloud",
+        "text": "What you say or type goes to the AI to be answered — through our servers on a plan, or straight to your own provider on Lifetime. An internet connection is required."
+      },
+      {
+        "icon": "Eye",
+        "title": "Awareness and camera — your switch",
+        "text": "Awareness (Arial noticing what you are doing and speaking first) and the camera are on by default. When they look, a screenshot or photo goes to the AI. Turn either off at any time."
+      },
+      {
+        "icon": "Cpu",
+        "title": "Memory lives on your PC",
+        "text": "What Arial remembers about you is saved on your computer. You can see it, edit it, tell it to forget something, or pause memory altogether."
+      },
+      {
+        "icon": "KeyRound",
+        "title": "Keys and Face Lock stay local",
+        "text": "Your own API keys stay on your PC and are sent only to their provider. Face Lock keeps an encrypted face print on your PC and never sends it anywhere."
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Never sold, never used for training",
+        "text": "We keep no voice recordings and never sell your information or use it to train AI. We do record usage and app opens to run your plan and improve Arial — our Privacy Policy lists exactly what."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Install and sign in",
+        "text": "One installer, then sign in with the email you bought on. Signing out on a PC frees its device slot."
+      },
+      {
+        "title": "Choose what it can see",
+        "text": "Use the Awareness switch in the title bar and the Camera switch in Settings. Both are on by default; turn them off whenever you like."
+      },
+      {
+        "title": "Manage what it remembers",
+        "text": "Open the Memory page to see what Arial remembers, correct it, or make it forget. Email us any time to see or delete what we hold."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does Arial AI run locally or offline?",
+        "a": "No. Arial needs an internet connection, because the AI that understands you and answers runs in the cloud. Actions such as opening apps or finding files happen on your PC, and your files, memory and Face Lock data are stored on your PC."
+      },
+      {
+        "q": "What does Arial AI send to the cloud?",
+        "a": "What you say or type; a screenshot or webcam photo when Arial looks (Awareness and the camera are on by default and can be switched off); and the parts of a file you ask it to read. On a monthly plan this goes through our servers to the AI model; on Lifetime it goes directly to your own AI provider."
+      },
+      {
+        "q": "Do you keep my conversations or recordings?",
+        "a": "We keep no voice recordings. On a plan, our servers keep a short, cleaned-up note of each request for a few days and a brief summary of the task, so we can see where Arial struggles. Arial's memory of you is stored on your PC. You can ask us to delete what we hold at any time."
+      },
+      {
+        "q": "Can I turn off the camera and Awareness?",
+        "a": "Yes. Awareness has a switch in the title bar, and the camera has its own switch in Settings. When they are off, Arial does not look at your screen or open your camera on its own."
+      },
+      {
+        "q": "Do you sell my data or train AI on it?",
+        "a": "No. We never sell your information and never use it to train AI models, and we do not allow the AI providers we use to train on it. On Lifetime, your requests go to your own AI provider, so their terms apply."
+      }
+    ],
+    "related": [
+      {
+        "to": "/privacy",
+        "label": "Privacy Policy"
+      },
+      {
+        "to": "/features/voice-control",
+        "label": "Voice Control"
+      },
+      {
+        "to": "/pricing",
+        "label": "Plans & Pricing"
+      }
+    ]
+  }
+]

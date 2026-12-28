@@ -1,0 +1,354 @@
+[
+  {
+    "slug": "gamers",
+    "persona": "Gamers",
+    "icon": "Gamepad2",
+    "metaTitle": "Arial AI for Gamers: A Sci-Fi Character on Your Rig",
+    "metaDescription": "A sci-fi AI character for your gaming rig: it talks with you between matches, launches games and music by voice and gives your setup something to screenshot.",
+    "h1Top": "Your rig already glows.",
+    "h1Highlight": "Now it talks back.",
+    "subtitle": "RGB was step one. Arial AI puts a living sci-fi character on your gaming rig — someone to talk to between matches, who can launch your games and music when you ask, and who makes your setup the one everyone screenshots.",
+    "definition": "For gamers, Arial AI is a sci-fi AI character that lives on your rig. It talks with you between matches, remembers you, and can handle small things by voice — launching a game or launcher, putting on music, telling you what is using your RAM — all inside a cinematic interface that matches the setup.",
+    "hero": "/arial-interface-real.jpg",
+    "pains": [
+      "Alt-tabbing out of a match to open Spotify or check something kills momentum.",
+      "A setup with $2,000 of hardware still looks like Windows 95 with wallpaper.",
+      "Late-night sessions alone, with nothing on the second screen but a browser tab."
+    ],
+    "plays": [
+      {
+        "command": "\"Launch Steam and open Discord\"",
+        "result": "Both open while you're still putting on the headset."
+      },
+      {
+        "command": "\"What's using my RAM right now?\"",
+        "result": "A spoken answer, with the heaviest apps named."
+      },
+      {
+        "command": "\"Send a WhatsApp to the squad: getting on now\"",
+        "result": "Message sent. Hands never left WASD."
+      },
+      {
+        "command": "\"Good game — that last round was rough\"",
+        "result": "It talks it through with you, like a friend at the desk."
+      }
+    ],
+    "benefits": [
+      {
+        "icon": "Sparkles",
+        "title": "Someone at your desk",
+        "text": "A character with its own voice and personality to talk to between matches — and on those late solo nights."
+      },
+      {
+        "icon": "Zap",
+        "title": "Small things, by voice",
+        "text": "Launch a game, open Discord, check your RAM — without breaking focus."
+      },
+      {
+        "icon": "MonitorPlay",
+        "title": "The flex factor",
+        "text": "A living sci-fi interface on the second monitor. Your setup tour just got its centerpiece."
+      },
+      {
+        "icon": "Gamepad2",
+        "title": "Fits the vibe",
+        "text": "Full color themes and a cinematic interface built to sit right next to your RGB and figures."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does Arial AI affect gaming performance?",
+        "a": "Like any app, it uses some of your PC while it is open. Many gamers keep it on a second monitor as a living set piece, and close it for their most demanding matches."
+      },
+      {
+        "q": "Can I launch games with my voice?",
+        "a": "Yes — launchers and games can be opened by voice (\"launch Steam\", \"open Valorant\"), along with Discord, Spotify, and anything else installed on your PC."
+      },
+      {
+        "q": "Will it look good with my setup?",
+        "a": "Arial AI is built as a cinematic sci-fi interface — the aesthetic was designed to be screenshotted. It's the software equivalent of your RGB finally meaning something."
+      }
+    ],
+    "related": [
+      {
+        "to": "/use-cases/streamers",
+        "label": "For Streamers"
+      },
+      {
+        "to": "/features/voice-control",
+        "label": "Voice Control"
+      },
+      {
+        "to": "/ai-character-for-pc",
+        "label": "The Arial Experience"
+      },
+      {
+        "to": "/anime-ai-desktop-assistant",
+        "label": "Anime AI Companion"
+      }
+    ]
+  },
+  {
+    "slug": "creators",
+    "persona": "Creators",
+    "icon": "Clapperboard",
+    "metaTitle": "AI Desktop Companion for Content Creators | Arial AI",
+    "metaDescription": "A sci-fi AI character for your creator setup: someone to talk ideas through with, small things done by voice, and the most cinematic thing in your B-roll.",
+    "h1Top": "Your desk, on camera.",
+    "h1Highlight": "Now with a co-star.",
+    "subtitle": "Every tech video is filmed over the same desktop. Arial AI puts a living, talking sci-fi character on yours — someone to bounce ideas off while you create, who can open your apps or find a file when you ask, and who steals every B-roll shot.",
+    "definition": "For content creators, Arial AI is a sci-fi AI character that lives on your Windows desktop. Talk ideas through with it, ask it to open your editing apps or find a file, and let its cinematic interface double as a visual on camera. It is a creative companion, not a tool for processing footage in bulk.",
+    "hero": "/arial-interface-real.jpg",
+    "pains": [
+      "Long editing nights with nobody to think out loud with.",
+      "Opening the same apps, folders and tabs by hand before every session.",
+      "Your videos about tech... filmed over a desktop that looks like everyone else's."
+    ],
+    "plays": [
+      {
+        "command": "\"Open Premiere Pro and my assets folder\"",
+        "result": "Your apps come up while you grab a coffee."
+      },
+      {
+        "command": "\"Find my file called desk-tour-thumbnail\"",
+        "result": "Found and opened — no digging through folders."
+      },
+      {
+        "command": "\"Create a folder called Desk Tour 2026 on my desktop\"",
+        "result": "Ready and waiting before the first clip lands."
+      },
+      {
+        "command": "\"Give me three title ideas for a desk tour video\"",
+        "result": "Ideas out loud, and a back-and-forth until one feels right."
+      }
+    ],
+    "benefits": [
+      {
+        "icon": "Sparkles",
+        "title": "Someone to think out loud with",
+        "text": "Talk through ideas, titles and hooks with a character that remembers what you are working on."
+      },
+      {
+        "icon": "Zap",
+        "title": "Small things, by voice",
+        "text": "Open your apps, make a folder, find a file — without breaking your flow."
+      },
+      {
+        "icon": "MonitorPlay",
+        "title": "B-roll that flexes",
+        "text": "A cinematic AI interface in frame instantly raises production value. Viewers will ask what it is."
+      },
+      {
+        "icon": "Shield",
+        "title": "Your files stay put",
+        "text": "Arial opens and finds your project files on your PC without uploading them. Only a file you ask it to read is sent to the AI."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can Arial AI organize all my footage?",
+        "a": "No — and it is not built to. Arial handles small, single asks, like creating a folder, finding a file or opening a project. Sorting hundreds of clips is a job for your editing software or a dedicated file tool."
+      },
+      {
+        "q": "Does it work with my editing software?",
+        "a": "Arial AI can open and switch between any installed app (Premiere, DaVinci, Photoshop, OBS). The editing itself stays with you and your tools — Arial is the company at your desk, not a replacement for them."
+      },
+      {
+        "q": "Is my unreleased content safe?",
+        "a": "Opening, finding and creating files happens on your PC, and Arial does not upload your projects. What you say to it — and any file you ask it to read, or anything it sees through Awareness or the camera — is sent to the AI to be answered. If a project is confidential, keep it off screen or switch Awareness off while you work."
+      }
+    ],
+    "related": [
+      {
+        "to": "/use-cases/streamers",
+        "label": "For Streamers"
+      },
+      {
+        "to": "/features/desktop-automation",
+        "label": "Everyday Help"
+      },
+      {
+        "to": "/blog/how-to-automate-pc-with-ai-voice-commands",
+        "label": "Voice Commands Guide"
+      }
+    ]
+  },
+  {
+    "slug": "developers",
+    "persona": "Developers",
+    "icon": "Code2",
+    "metaTitle": "Arial AI for Developers: Not a Coding Tool, a Character",
+    "metaDescription": "Arial AI does not write code. It is an AI character for your Windows desk. For developers: source code is not sold, which models run, and how API keys work.",
+    "h1Top": "You build the future all day.",
+    "h1Highlight": "Your desk should feel like it.",
+    "subtitle": "Your editor, terminal and coding assistants do the work. Arial AI is something else — the AI you pictured as a kid, living on your Windows desk. It talks, remembers you, opens your setup when you ask, and makes the whole room feel like a lab.",
+    "definition": "For developers, Arial AI is not a coding tool — your editor and AI coding assistants already do that job. It is the sci-fi AI character on your desk: you talk with it, it remembers you, and it can handle small things by voice, like opening your project folder or telling you what is eating your RAM. On a monthly plan the AI runs on our servers, so there is nothing to configure; on Lifetime it runs on your own API keys.",
+    "hero": "/arial-interface-real.jpg",
+    "pains": [
+      "Long sessions in a silent room, talking only to a compiler.",
+      "A desk full of powerful hardware that still feels like an office cubicle.",
+      "Every AI tool you use is a text box. None of them feel like the AI you grew up imagining."
+    ],
+    "plays": [
+      {
+        "command": "\"Open VS Code, my projects folder, and localhost:3000\"",
+        "result": "Your setup opens while the coffee brews."
+      },
+      {
+        "command": "\"Create a folder called api-gateway in my Projects folder\"",
+        "result": "Done in seconds, while your hands stay on the current bug."
+      },
+      {
+        "command": "\"What's eating my RAM?\"",
+        "result": "The node process you forgot about, named and shamed."
+      },
+      {
+        "command": "\"I shipped it. Finally.\"",
+        "result": "It celebrates with you — and remembers the win next time you talk."
+      }
+    ],
+    "benefits": [
+      {
+        "icon": "Sparkles",
+        "title": "A character, not a text box",
+        "text": "A character with a voice, a personality and a memory — the opposite of another chat window."
+      },
+      {
+        "icon": "Zap",
+        "title": "Small things, by voice",
+        "text": "Open your editor, project folder or a local site with one sentence."
+      },
+      {
+        "icon": "Gauge",
+        "title": "Quick system checks",
+        "text": "RAM, CPU, storage, rogue processes — ask instead of opening Task Manager again."
+      },
+      {
+        "icon": "Code2",
+        "title": "Not another dev tool",
+        "text": "Your editor and coding assistants do the work. Arial is the presence on the desk that makes the room feel like a lab."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I get Arial AI's source code?",
+        "a": "No. Arial AI is sold as ready-made application access only — the source code is not included and not for sale. On a monthly plan the AI is included and runs on our servers. On Lifetime it runs on your own AI provider API keys, and that provider bills you directly for what you use."
+      },
+      {
+        "q": "Which AI models can Arial use?",
+        "a": "On a monthly plan, every model we support is included and runs on our servers — no API key and no separate provider bill, and every plan gets the same models. On Lifetime, Arial runs on your own API keys from the providers it supports, and the provider bills you directly."
+      },
+      {
+        "q": "Is Arial AI a coding or automation tool?",
+        "a": "No. It doesn't write your code or run your pipelines — your editor, terminal and coding assistants are better at that. Arial is the character on your desk: someone to talk to, who remembers you and can handle small things on your PC when you ask."
+      }
+    ],
+    "related": [
+      {
+        "to": "/pricing",
+        "label": "Plans & Pricing"
+      },
+      {
+        "to": "/features/desktop-automation",
+        "label": "Everyday Help"
+      },
+      {
+        "to": "/features/offline-private",
+        "label": "Privacy & Control"
+      },
+      {
+        "to": "/blog/arial-ai-open-source-github",
+        "label": "Open Source and GitHub"
+      }
+    ]
+  },
+  {
+    "slug": "streamers",
+    "persona": "Streamers",
+    "icon": "Radio",
+    "metaTitle": "Arial AI for Streamers: An On-Screen AI Character",
+    "metaDescription": "A sci-fi AI character on your stream that talks back and gives chat something to clip, and can launch games or music by voice without dead air.",
+    "h1Top": "Give your stream",
+    "h1Highlight": "a second character.",
+    "subtitle": "Every stream has the same overlays. Yours can have a co-host — a living AI character on screen that answers you out loud and gives chat something to clip. And when you ask, it opens a game or puts on music.",
+    "definition": "For streamers, Arial AI is a second character on screen: a cinematic AI that talks back out loud and looks incredible on camera. It can also handle small things by voice — opening a game, putting on music, checking your CPU — so you don't have to alt-tab on stream.",
+    "hero": "/arial-interface-real.jpg",
+    "pains": [
+      "Your overlay looks like everyone else's overlay.",
+      "Alt-tabbing on stream to change music or open a game = dead air.",
+      "Nothing about the setup gives chat a reason to clip and share."
+    ],
+    "plays": [
+      {
+        "command": "\"Say hi to chat — it's Friday night\"",
+        "result": "A live, in-character hello. Instant clip."
+      },
+      {
+        "command": "\"What's my CPU sitting at?\"",
+        "result": "Spoken system check mid-stream — content AND diagnostics."
+      },
+      {
+        "command": "\"Play some chill music on YouTube\"",
+        "result": "Music on, no dead air — and chat sees it happen."
+      },
+      {
+        "command": "\"Open my Twitch dashboard\"",
+        "result": "Handled by voice while you keep talking to chat."
+      }
+    ],
+    "benefits": [
+      {
+        "icon": "MonitorPlay",
+        "title": "Clippable by design",
+        "text": "A sci-fi AI that talks back on stream is a moment. Expect \"what is that?!\" in chat."
+      },
+      {
+        "icon": "Zap",
+        "title": "No dead air",
+        "text": "Music, games and dashboards — small asks by voice while you stay on camera."
+      },
+      {
+        "icon": "Gauge",
+        "title": "Quick checks, mid-stream",
+        "text": "Ask how your CPU is doing instead of alt-tabbing to Task Manager."
+      },
+      {
+        "icon": "Crown",
+        "title": "Brand differentiation",
+        "text": "Your stream becomes \"the one with the AI co-host\". That's a moat overlays can't copy."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Will Arial AI hurt my stream performance?",
+        "a": "Like any app, it uses some of your PC while it is open. Many streamers run it on a second monitor as the on-camera set piece, and you can close it any time you need every frame."
+      },
+      {
+        "q": "Does it show up well on camera?",
+        "a": "Yes — the cinematic interface is high-contrast and animated, designed to read clearly even in a webcam-corner or second-monitor shot."
+      },
+      {
+        "q": "Can it do things mid-stream?",
+        "a": "Yes, small things by voice: open a game or a dashboard, put on music, check your CPU — while you keep talking to chat. It is a co-star on screen, not a stream-production tool."
+      }
+    ],
+    "related": [
+      {
+        "to": "/use-cases/gamers",
+        "label": "For Gamers"
+      },
+      {
+        "to": "/features/voice-control",
+        "label": "Voice Control"
+      },
+      {
+        "to": "/ai-character-for-pc",
+        "label": "The Arial Experience"
+      },
+      {
+        "to": "/anime-ai-desktop-assistant",
+        "label": "Anime AI Companion"
+      }
+    ]
+  }
+]

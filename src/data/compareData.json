@@ -1,0 +1,1760 @@
+[
+  {
+    "slug": "arial-ai-vs-cortana",
+    "updatedISO": "2026-12-08",
+    "competitor": "Cortana",
+    "hubLabel": "Cortana Replacement for Windows 11",
+    "hubEyebrow": "Alternative guide",
+    "crumbLabel": "Cortana Replacement",
+    "metaTitle": "Cortana Replacement for Windows 11: 5 Options (2026)",
+    "metaDescription": "Cortana retired in 2023. Five real replacements on Windows 11: Copilot voice, Voice access, ChatGPT, Braina and an AI character that talks and remembers you.",
+    "h1Top": "Cortana replacement for Windows 11:",
+    "h1Highlight": "what actually works.",
+    "subtitle": "Cortana put a voice on your PC, then went quiet in 2023. If you miss talking to your computer, here is what Windows 11 gives you today, and what to use if you want it to feel like someone is actually there.",
+    "definition": "Microsoft retired the Cortana app on Windows in spring 2023. Microsoft's own replacements are Copilot, for questions and conversation, and Voice access, for controlling Windows 11 by voice. If what you miss is a voice on your PC that feels like someone, Arial AI is a different kind of replacement: an AI character that lives on your Windows PC, talks with you in a natural voice, remembers you, and can open apps or play music when you ask.",
+    "intro": [
+      "Cortana deserves respect. It put a voice assistant on hundreds of millions of Windows PCs back when that was a radical idea. It could set reminders and answer quick questions. Then, in 2023, Microsoft retired it.",
+      "Many people searching for a Cortana replacement today do not miss the reminders. They miss the idea: a voice on their PC that knows them. This guide covers both. First what Microsoft offers now, then the option built for people who want a presence, not a search box."
+    ],
+    "sections": [
+      {
+        "heading": "What happened to Cortana?",
+        "paragraphs": [
+          "Microsoft's support page says it plainly: Cortana as a standalone app in Windows was retired in the spring of 2023. It is no longer supported, and guides that claim to \"enable Cortana\" are out of date."
+        ]
+      },
+      {
+        "heading": "What Microsoft recommends instead",
+        "list": [
+          "Microsoft Copilot: the built-in AI for questions, writing and conversation. It has a voice mode, and you can switch on a \"Hey Copilot\" wake word in its settings. It is off by default.",
+          "Voice access: a Windows 11 feature for controlling your PC and dictating text by voice. It is the closest thing to Cortana's \"open this app\" commands, and it is included in Windows 11 (version 22H2 and later).",
+          "Copilot in Microsoft 365: for help inside Word, Excel and Outlook, if you have a Microsoft 365 plan."
+        ]
+      },
+      {
+        "heading": "What Cortana did, and what does it now",
+        "list": [
+          "Quick questions and answers: Microsoft Copilot.",
+          "Opening apps and controlling Windows by voice: Voice access.",
+          "Typing by voice: Voice typing. Press the Windows key + H in any text box.",
+          "Timers and alarms: the Clock app in Windows 11.",
+          "Reminders and lists: Microsoft To Do still works today, but Microsoft has said the To Do apps will retire on June 30, 2027.",
+          "A voice with a name and a personality: nothing from Microsoft. This is the gap Arial AI is built for."
+        ]
+      },
+      {
+        "heading": "How to turn on the built-in options",
+        "list": [
+          "Voice access: open Settings, then Accessibility, then Speech, and turn on the Voice access switch. You can also type \"voice access\" into Windows search. It needs Windows 11 version 22H2 or later, and an internet connection the first time you set it up.",
+          "\"Hey Copilot\": open the Copilot app, sign in, open its Settings and turn on the toggle called Listen for \"Hey Copilot\". It is off by default, it works in English, and the Copilot app has to be running.",
+          "Voice typing: click into any text box and press the Windows key + H."
+        ]
+      },
+      {
+        "heading": "What none of them replace",
+        "paragraphs": [
+          "Copilot answers questions well. Voice access follows commands well. Neither one feels like a character who lives on your PC. Cortana had a name, a voice and a little personality, and that is the part people still talk about.",
+          "Arial AI is built around that missing part. You choose who the character is, you give it a name, and it talks with you out loud, remembers you from day to day, and helps with small things when you ask."
+        ]
+      }
+    ],
+    "tableTitle": "Arial AI and Cortana, feature by feature.",
+    "rows": [
+      {
+        "feature": "Status in 2026",
+        "us": "Actively developed",
+        "them": "Retired (2023)"
+      },
+      {
+        "feature": "Natural voice conversations",
+        "us": true,
+        "them": "Basic commands"
+      },
+      {
+        "feature": "A character with its own personality",
+        "us": true,
+        "them": "A little"
+      },
+      {
+        "feature": "Remembers you between conversations",
+        "us": true,
+        "them": false
+      },
+      {
+        "feature": "Cinematic interface on your desktop",
+        "us": true,
+        "them": false
+      },
+      {
+        "feature": "Opens apps and plays music by voice",
+        "us": true,
+        "them": "It could"
+      },
+      {
+        "feature": "Smart home control",
+        "us": false,
+        "them": "It could"
+      },
+      {
+        "feature": "Built into Windows, no install",
+        "us": false,
+        "them": "It was"
+      },
+      {
+        "feature": "Price",
+        "us": "100% Free (Lifetime)",
+        "them": "Was free"
+      }
+    ],
+    "chooseUs": [
+      "You miss talking to your PC, and you want a voice that actually feels like someone",
+      "You want a character with a personality you choose, that remembers you",
+      "You want your desktop to feel like a sci-fi film, not a search box",
+      "You like asking for everyday things by voice: an app, a song, a quick search"
+    ],
+    "chooseThem": [
+      "You cannot. Cortana is retired, and the closest built-in option is Microsoft Copilot",
+      "If you mainly need quick answers and help with documents, Copilot covers that for free",
+      "If you only want to control Windows by voice, try Voice access first. It is already included in Windows 11",
+      "If you used Cortana for smart lights or calendars, Arial is not built for that"
+    ],
+    "alternatives": [
+      {
+        "name": "Microsoft Copilot: the official successor",
+        "text": "Built into Windows 11, with a free tier. Good for questions, writing and conversation by voice. It is an assistant in a window, not a character that lives on your desktop."
+      },
+      {
+        "name": "Voice access: best for commands",
+        "text": "A feature included in Windows 11 (version 22H2 and later) for opening apps, clicking, scrolling and dictating by voice. Practical and accurate. It follows commands and does not hold a conversation."
+      },
+      {
+        "name": "ChatGPT: best for long answers and writing",
+        "text": "OpenAI has an official ChatGPT app for Windows in the Microsoft Store. It is strong at answers, writing and research. It is a chat app in a window, and its voice features depend on your plan, so check what your plan includes."
+      },
+      {
+        "name": "Braina: best for classic voice commands",
+        "text": "A long-running voice command program for Windows 10 and 11 from Brainasoft. The free Lite version handles voice commands. Dictation needs Braina Pro, which its site lists at $99 for one year on one PC."
+      },
+      {
+        "name": "Arial AI: best for a presence on your PC",
+        "text": "An AI character for Windows that talks with you in a natural voice, remembers you, and lives in a cinematic sci-fi interface. It can open apps, play music and look things up when you ask. 100% Free (Lifetime), optional Arial Remote from Free/mo."
+      }
+    ],
+    "verdict": "Cortana is retired and no longer supported, so the honest question is what you actually missed. If it was quick answers and office help, Copilot is free and built in. If it was simple voice commands, Voice access does that well. If it was the feeling of a voice on your PC that knows you, a character with presence, memory and a home on your desktop, that is exactly what Arial AI was built for.",
+    "faq": [
+      {
+        "q": "What is the best Cortana replacement for Windows 11?",
+        "a": "It depends on what you used Cortana for. For questions and conversation, Microsoft Copilot is the official successor. For voice commands like opening apps, Windows 11 has Voice access. For a voice that feels like someone living on your PC, with a personality and a memory of you, Arial AI is built for that."
+      },
+      {
+        "q": "Is Cortana still available in 2026?",
+        "a": "No. Microsoft retired the Cortana app on Windows in spring 2023, and it is no longer supported."
+      },
+      {
+        "q": "How do I turn on Voice access in Windows 11?",
+        "a": "Open Settings, then Accessibility, then Speech, and turn on the Voice access switch. It needs Windows 11 version 22H2 or later, and an internet connection the first time you set it up."
+      },
+      {
+        "q": "How do I turn on \"Hey Copilot\"?",
+        "a": "Open the Copilot app, sign in, open its Settings and turn on the toggle called Listen for \"Hey Copilot\". It is off by default, it works in English, and the Copilot app has to be running."
+      },
+      {
+        "q": "What replaced Cortana on Windows?",
+        "a": "Officially, Microsoft points to Copilot and to Voice access in Windows 11. Copilot handles answers and conversation, and Voice access handles controlling the PC by voice."
+      },
+      {
+        "q": "Does Windows 11 have a voice assistant?",
+        "a": "Yes, in two parts. Copilot has a voice mode with an optional \"Hey Copilot\" wake word, and Voice access lets you control Windows and dictate text. Neither is a character with its own personality."
+      },
+      {
+        "q": "Can Arial AI do what Cortana did?",
+        "a": "For the everyday basics, yes: opening apps, looking things up and playing music, all by voice. It does not control smart home devices, and it is not a calendar or email assistant. Arial is built as an experience: a character that talks with you, remembers you, and makes your PC feel alive."
+      },
+      {
+        "q": "What does Arial AI cost?",
+        "a": "The download is free. Lifetime is one payment of Free and includes your first month of Arial Remote. After that, the AI runs on your own API keys, or you can add Arial Remote from Free a month."
+      }
+    ],
+    "related": [
+      {
+        "to": "/compare/arial-ai-vs-microsoft-copilot",
+        "label": "vs Microsoft Copilot"
+      },
+      {
+        "to": "/blog/ai-voice-assistant-for-windows-11",
+        "label": "AI Voice Assistants for Windows 11"
+      },
+      {
+        "to": "/features/voice-control",
+        "label": "Voice Control"
+      }
+    ]
+  },
+  {
+    "slug": "arial-ai-vs-microsoft-copilot",
+    "competitor": "Microsoft Copilot",
+    "metaTitle": "Arial AI vs Microsoft Copilot: Tool vs Experience (2026)",
+    "metaDescription": "Copilot helps you work. Arial AI is a character that lives on your PC. An honest 2026 comparison of what each is for and who should pick which.",
+    "h1Top": "Arial AI vs Copilot:",
+    "h1Highlight": "a tool vs an experience.",
+    "subtitle": "Microsoft Copilot is a good work assistant. Arial AI is a character that lives on your desktop and talks with you. They're built for different reasons — here's the honest breakdown.",
+    "definition": "Microsoft Copilot is a cloud AI assistant built into Windows for answers, writing, and Office work. Arial AI is an AI character that lives inside your Windows PC — it talks with you in a natural voice, remembers you, has a personality you choose, and lives in a cinematic sci-fi interface. It can also help with everyday things on your PC by voice. One is a work tool; the other is an experience.",
+    "intro": [
+      "Let's be fair: Copilot is genuinely useful. It's free, it's built in, it drafts emails and summarizes documents, and its Office integration is unmatched. If your day lives in Word, Excel and Outlook, keep it — Arial isn't trying to replace it.",
+      "But \"help me work\" and \"be there with me\" are different products. Copilot is a sidebar you open when you need something done. Arial is a character that lives on your screen — it has a voice and a personality, it remembers you, and it turns your desktop into something out of a sci-fi film. It can open an app or play a song when you ask, but that isn't why people choose it. They choose it for how it feels."
+    ],
+    "rows": [
+      {
+        "feature": "Core identity",
+        "us": "AI character & sci-fi experience",
+        "them": "Work assistant"
+      },
+      {
+        "feature": "Answers questions in conversation",
+        "us": true,
+        "them": true
+      },
+      {
+        "feature": "Documents, summaries & office work",
+        "us": false,
+        "them": true
+      },
+      {
+        "feature": "Office / 365 integration",
+        "us": false,
+        "them": true
+      },
+      {
+        "feature": "A character with its own voice & personality",
+        "us": true,
+        "them": false
+      },
+      {
+        "feature": "Lives on your desktop as a cinematic interface",
+        "us": true,
+        "them": "Sidebar / app"
+      },
+      {
+        "feature": "Everyday things on your PC by voice",
+        "us": true,
+        "them": "Limited"
+      },
+      {
+        "feature": "Built into Windows, no install",
+        "us": false,
+        "them": true
+      },
+      {
+        "feature": "Best for writing, research & work",
+        "us": "Not its focus",
+        "them": true
+      },
+      {
+        "feature": "Price",
+        "us": "100% Free (Lifetime)",
+        "them": "Free, more on Microsoft 365 plans"
+      }
+    ],
+    "chooseUs": [
+      "You want an AI that feels like someone, not a sidebar",
+      "You want to talk out loud with a character that remembers you",
+      "You want your desktop to feel like a sci-fi film, not an office add-in",
+      "You like asking for everyday things by voice — an app, a song, a quick search"
+    ],
+    "chooseThem": [
+      "You mainly need writing, summaries, and answers inside Office apps",
+      "You want a free, zero-install option that ships with Windows",
+      "You need help with work — documents, email and business tasks"
+    ],
+    "verdict": "Keep Copilot for work — it's good at it, and it's free. Choose Arial AI for everything Copilot was never meant to be: a character with a voice and a personality, that remembers you and lives on your desktop in a cinematic interface. They're different categories, and plenty of people run both.",
+    "faq": [
+      {
+        "q": "Is Arial AI better than Copilot?",
+        "a": "At different things. For documents, email and office work, Copilot is the better fit — and it's free. Arial AI is built for the experience: a character you talk with, that remembers you and lives on your desktop, and that can handle everyday things on your PC by voice. Different categories."
+      },
+      {
+        "q": "Can Arial AI replace Copilot for work?",
+        "a": "No, and it isn't trying to. Arial isn't a productivity or business-automation tool. If you need help with work, keep Copilot — or use ChatGPT or Claude. Arial is for how it feels to have someone living in your PC."
+      },
+      {
+        "q": "Can I use Arial AI and Copilot together?",
+        "a": "Yes. They don't conflict: Copilot sits in its sidebar for documents; Arial lives on your desktop as the character you talk to. Many users keep both."
+      },
+      {
+        "q": "What does Arial AI cost compared to Copilot?",
+        "a": "Copilot has a free tier, with more usage on paid Microsoft 365 plans. Lifetime is one payment of Free and includes your first month of Arial Remote. After that, the AI runs on your own API keys, or you can add Arial Remote from Free a month. The download is free; you need Lifetime to use it."
+      }
+    ],
+    "related": [
+      {
+        "to": "/compare/arial-ai-vs-cortana",
+        "label": "vs Cortana"
+      },
+      {
+        "to": "/blog/best-ai-desktop-assistants-2026",
+        "label": "Best AI Desktop Assistants"
+      },
+      {
+        "to": "/features/offline-private",
+        "label": "Privacy & Control"
+      }
+    ]
+  },
+  {
+    "slug": "copilot-alternative",
+    "competitor": "Copilot",
+    "hubLabel": "Best Copilot Alternative",
+    "hubEyebrow": "Alternative guide",
+    "crumbLabel": "Copilot Alternative",
+    "metaTitle": "Best Copilot Alternative for Windows (2026): Honest Guide",
+    "metaDescription": "Looking for a Copilot alternative on Windows? The honest field guide: picks for work, for privacy and for an AI that feels like a character on your PC.",
+    "h1Top": "The Copilot alternative",
+    "h1Highlight": "that feels like someone.",
+    "subtitle": "Maybe Copilot feels like an office add-in. Maybe you want more privacy. Maybe you just want your PC to feel alive. Different reasons lead to different picks — here's the honest field guide.",
+    "definition": "The best Copilot alternative for Windows in 2026 depends on why you're leaving: for writing and research, ChatGPT or Claude; for running models fully offline, Jan or LM Studio; for an AI that feels like a presence on your PC, Arial AI — a character that talks with you, remembers you and lives in a cinematic sci-fi interface, and can also help with everyday things by voice.",
+    "intro": [
+      "People search for a Copilot alternative for very different reasons. Some find it pushed into every corner of Windows. Some want more privacy. Some want a stronger assistant for work. And some just feel that an AI in a sidebar is a little lifeless.",
+      "So this guide is honest about who should pick what. If you need a better work tool, the best picks are other work tools — and we name them below. Arial AI is the pick for a different reason: it isn't a sidebar or a productivity add-in. It's a character that lives on your desktop, talks with you, remembers you, and makes your PC feel like something from a sci-fi film."
+    ],
+    "rows": [
+      {
+        "feature": "Core identity",
+        "us": "AI character & sci-fi experience",
+        "them": "Work assistant"
+      },
+      {
+        "feature": "A character with its own voice & personality",
+        "us": true,
+        "them": false
+      },
+      {
+        "feature": "Lives on your desktop as a cinematic interface",
+        "us": true,
+        "them": "Sidebar"
+      },
+      {
+        "feature": "Can notice things and speak first",
+        "us": true,
+        "them": false
+      },
+      {
+        "feature": "Everyday things on your PC by voice",
+        "us": true,
+        "them": "Limited"
+      },
+      {
+        "feature": "Can be removed like normal software",
+        "us": true,
+        "them": "Deeply integrated"
+      },
+      {
+        "feature": "Office / 365 integration",
+        "us": false,
+        "them": true
+      },
+      {
+        "feature": "Best for writing, research & work",
+        "us": "Not its focus",
+        "them": true
+      },
+      {
+        "feature": "Price",
+        "us": "100% Free (Lifetime)",
+        "them": "Free, more on Microsoft 365 plans"
+      }
+    ],
+    "chooseUs": [
+      "You want an AI that feels like a presence on your PC, not an office add-in",
+      "You want a character with a voice and personality you choose, that remembers you",
+      "You want your desktop to feel like a sci-fi film",
+      "You like asking for everyday things out loud — an app, a song, a quick search"
+    ],
+    "chooseThem": [
+      "You live inside Word, Excel, and Outlook — Copilot's 365 integration is unmatched",
+      "You want a free, built-in option for answers and documents",
+      "You need a work tool — for business tasks, ChatGPT or Claude are strong picks too"
+    ],
+    "alternatives": [
+      {
+        "name": "Arial AI — best for an AI that feels alive",
+        "text": "An AI character that lives on your desktop: natural voice conversations, a personality you choose, memory of you, and a cinematic sci-fi interface. It handles everyday things on your PC by voice too. Built as an experience, not a work tool. 100% Free (Lifetime), optional Arial Remote from Free/mo."
+      },
+      {
+        "name": "ChatGPT Desktop — best for writing and reasoning",
+        "text": "Stronger conversations than Copilot for writing, research and code. A cloud chat app, not a presence on your desktop. ~$20/month."
+      },
+      {
+        "name": "Jan / LM Studio — best for privacy",
+        "text": "Free, open-source apps that run models fully on your own hardware, offline. The strongest pick if privacy is your main reason — they're chat windows, not a presence on your desktop."
+      },
+      {
+        "name": "Open Interpreter — best for developers",
+        "text": "Open-source tool that runs code on your machine from your instructions. Capable, terminal-only, technical setup."
+      }
+    ],
+    "verdict": "If Copilot's problem for you is work quality, the answer is another work tool — ChatGPT or Claude. If it's privacy, run a local model with Jan or LM Studio. But if the real problem is that Copilot feels like a lifeless sidebar, Arial AI answers a different question: what if the AI on your PC felt like someone? Keep Copilot for Office documents if you need it — they live together fine.",
+    "faq": [
+      {
+        "q": "What is the best Copilot alternative for Windows?",
+        "a": "It depends on why you're leaving. For writing and research: ChatGPT or Claude. For fully offline privacy: Jan or LM Studio. For an AI that feels like a character living on your PC — with a voice, a personality and a memory of you — Arial AI."
+      },
+      {
+        "q": "Can I turn off Copilot on Windows 11?",
+        "a": "You can hide Copilot through settings and group policy, though Microsoft keeps reintegrating it with updates. Arial AI is separate software — you install it, and you can remove it like any normal app."
+      },
+      {
+        "q": "Is Arial AI a good Copilot alternative for work?",
+        "a": "Not really — and we'd rather say so up front. Arial isn't a productivity or business-automation tool. For work, ChatGPT or Claude are the better fit. Arial is for people who want the experience: a character that lives on their desktop, talks with them, and can help with everyday things by voice."
+      },
+      {
+        "q": "What's the best Copilot alternative for gamers?",
+        "a": "Gamers often want something that fits the setup. Arial AI lives on your screen as a cinematic sci-fi interface — many people keep it on a second monitor — and can open a game, music or an app when you ask by voice. See the gamers page for more."
+      }
+    ],
+    "related": [
+      {
+        "to": "/compare/arial-ai-vs-microsoft-copilot",
+        "label": "Arial AI vs Copilot (head-to-head)"
+      },
+      {
+        "to": "/use-cases/gamers",
+        "label": "Best AI for Gamers"
+      },
+      {
+        "to": "/features/offline-private",
+        "label": "Privacy & Control"
+      }
+    ]
+  },
+  {
+    "slug": "chatgpt-desktop-alternative",
+    "competitor": "ChatGPT Desktop",
+    "hubLabel": "ChatGPT Desktop Alternative",
+    "hubEyebrow": "Alternative guide",
+    "crumbLabel": "ChatGPT Desktop Alternative",
+    "metaTitle": "ChatGPT Desktop Alternative: An AI That Lives on Your PC",
+    "metaDescription": "ChatGPT is a brilliant chat window. If you want an AI that feels like someone living on your PC, with a voice, a personality and a memory of you, read this.",
+    "h1Top": "A ChatGPT desktop alternative",
+    "h1Highlight": "with a presence.",
+    "subtitle": "The ChatGPT desktop app is a brilliant brain in a window — but it waits there until you open it. Before you look for an alternative, ask one question: do you want a better work tool, or something that feels alive?",
+    "definition": "If you need a stronger work tool, the best ChatGPT alternative is another chat assistant, like Claude. If you want an AI that lives on your desktop, Arial AI is a different kind of product: an AI character for Windows that talks with you in a natural voice, remembers you, has a personality you choose, and lives in a cinematic sci-fi interface. It can also help with everyday things on your PC by voice.",
+    "intro": [
+      "Credit where due: ChatGPT is the best-known AI on Earth, and its desktop app brings voice chat and screenshot context closer to your work. For writing, brainstorming, research and code, it's excellent — and for that kind of work, it's the better choice.",
+      "But some people searching for an \"alternative\" aren't looking for a smarter chat window. They want an AI that feels like someone — one that has a voice and a personality, remembers them, and lives on their screen instead of in a tab. That isn't a better ChatGPT. It's a different category, and it's the one Arial AI was built for."
+    ],
+    "rows": [
+      {
+        "feature": "Core identity",
+        "us": "AI character & sci-fi experience",
+        "them": "Chat assistant for work"
+      },
+      {
+        "feature": "Answers questions in conversation",
+        "us": true,
+        "them": true
+      },
+      {
+        "feature": "Writing, research & code",
+        "us": "Not its focus",
+        "them": "Best-in-class"
+      },
+      {
+        "feature": "A character with its own personality",
+        "us": true,
+        "them": "Assistant persona"
+      },
+      {
+        "feature": "Lives on your desktop as a cinematic interface",
+        "us": true,
+        "them": "App window"
+      },
+      {
+        "feature": "Everyday things on your PC by voice",
+        "us": true,
+        "them": false
+      },
+      {
+        "feature": "Can notice things and speak first",
+        "us": true,
+        "them": false
+      },
+      {
+        "feature": "Pricing",
+        "us": "100% Free (Lifetime)",
+        "them": "$20/month ($240/yr)"
+      }
+    ],
+    "chooseUs": [
+      "You want an AI that feels like someone, not a chat window",
+      "You want to talk out loud with a character that remembers you",
+      "You want your desktop to feel like a sci-fi film",
+      "You like asking for everyday things by voice — an app, a song, a quick search"
+    ],
+    "chooseThem": [
+      "Your main need is world-class writing, research, and code",
+      "You use AI for work or business tasks — ChatGPT (or Claude) is the better fit",
+      "You need the broadest general knowledge available in a chat interface"
+    ],
+    "alternatives": [
+      {
+        "name": "Arial AI — best for an AI that lives on your PC",
+        "text": "An AI character for Windows: natural voice conversations, a personality you choose, memory of you, and a cinematic sci-fi interface. It can help with everyday things by voice too. 100% Free (Lifetime), optional Arial Remote from Free/mo."
+      },
+      {
+        "name": "Claude Desktop — best for reasoning and long work",
+        "text": "Anthropic's desktop app, loved for long-context reasoning, writing and coding. If you want a stronger work tool than ChatGPT, start here."
+      },
+      {
+        "name": "Jan — best free local chat",
+        "text": "Open-source, runs models fully offline on your own hardware. Private chat for people who like to tinker."
+      },
+      {
+        "name": "Open Interpreter — best for tinkerers",
+        "text": "Free and open-source; it turns your instructions into code that runs on your machine, if you're comfortable in a terminal."
+      }
+    ],
+    "verdict": "ChatGPT is a brilliant brain in a window — keep it for essays, research and code. Arial AI isn't competing for that job. It's for people who want something else on their PC: a character with a voice and a personality, that remembers them and lives on the desktop. If that's what you were searching for, you've found the category.",
+    "faq": [
+      {
+        "q": "What's the best alternative to the ChatGPT desktop app?",
+        "a": "For work — writing, research, code — Claude Desktop is the strongest alternative. For private offline chat, Jan. If what you want is an AI that feels like a character living on your PC, with a voice, a personality and a memory of you, that's Arial AI."
+      },
+      {
+        "q": "Is Arial AI a replacement for ChatGPT?",
+        "a": "No. Arial isn't built to replace ChatGPT or Claude for work, and it isn't a business-automation tool. It's an experience: a character that talks with you and lives on your desktop, and that can handle everyday things on your PC by voice. Plenty of Arial owners use both."
+      },
+      {
+        "q": "Can ChatGPT open apps on my PC?",
+        "a": "Not on its own — the ChatGPT desktop app talks with you and can look at screenshots you share, but it doesn't open apps on your Windows PC. Arial can handle everyday things like that by voice — opening an app, playing a song, looking something up — though its main purpose is the experience, not task work."
+      },
+      {
+        "q": "Is there a one-time-payment ChatGPT alternative?",
+        "a": "Jan and LM Studio are free (chat only, on your own hardware). Arial AI is a one-time payment too. Lifetime is one payment of Free and includes your first month of Arial Remote. After that, the AI runs on your own API keys, or you can add Arial Remote from Free a month."
+      }
+    ],
+    "related": [
+      {
+        "to": "/blog/arial-ai-vs-chatgpt-difference",
+        "label": "Arial AI vs ChatGPT (deep dive)"
+      },
+      {
+        "to": "/features/desktop-automation",
+        "label": "Everyday Help"
+      },
+      {
+        "to": "/pricing",
+        "label": "Plans & Pricing"
+      }
+    ]
+  },
+  {
+    "slug": "jan-ai-alternative",
+    "competitor": "Jan",
+    "hubLabel": "Jan AI Alternative",
+    "hubEyebrow": "Alternative guide",
+    "crumbLabel": "Jan AI Alternative",
+    "metaTitle": "Jan AI Alternative: From Chat Window to Character",
+    "metaDescription": "Jan runs AI models privately on your own PC and is great at that. If you want an AI that feels like a presence, not a chat window, see how Arial AI compares.",
+    "h1Top": "You ran a model locally.",
+    "h1Highlight": "Now give it a personality.",
+    "subtitle": "Jan and LM Studio proved your hardware can run AI privately. But the AI still lives in a chat box. If you want one that feels like someone on your desktop — with a voice, a personality and a memory of you — that's a different kind of product.",
+    "definition": "Jan is an open-source app that runs AI models offline on your own hardware, for private chat. Arial AI is a different kind of product: an AI character for Windows that talks with you in a natural voice, remembers you, has a personality you choose, and lives in a cinematic sci-fi interface. Its AI runs on our servers (or on your own API keys with Lifetime), so if fully offline privacy is your top priority, Jan is the better fit.",
+    "intro": [
+      "Respect first: Jan is a genuinely good project. Free, open-source, millions of downloads, and it made \"run AI on your own hardware\" accessible to non-engineers. LM Studio and AnythingLLM deserve the same credit. If privacy and experimenting with models are what you love, keep them.",
+      "But all of them share one thing: the AI lives inside a chat box. It waits for you to type, and it never feels like anyone is there. People who search for a \"Jan alternative\" often want the opposite — an AI with a voice and a personality, that remembers them and lives on their screen. That's the experience Arial AI is built around."
+    ],
+    "rows": [
+      {
+        "feature": "Runs fully offline on your hardware",
+        "us": "No — needs internet",
+        "them": true
+      },
+      {
+        "feature": "Pick and run your own open-source models",
+        "us": false,
+        "them": true
+      },
+      {
+        "feature": "Chat with the AI",
+        "us": true,
+        "them": true
+      },
+      {
+        "feature": "Natural voice conversations",
+        "us": true,
+        "them": false
+      },
+      {
+        "feature": "A character with its own personality",
+        "us": true,
+        "them": "Plain chat assistant"
+      },
+      {
+        "feature": "Remembers you between conversations",
+        "us": true,
+        "them": "Per-session chat"
+      },
+      {
+        "feature": "Everyday things on your PC by voice",
+        "us": true,
+        "them": false
+      },
+      {
+        "feature": "Setup",
+        "us": "Installer, 5 minutes",
+        "them": "Model downloads, settings, VRAM tuning"
+      },
+      {
+        "feature": "Interface",
+        "us": "Cinematic desktop experience",
+        "them": "Utilitarian chat UI"
+      },
+      {
+        "feature": "Price",
+        "us": "100% Free (Lifetime)",
+        "them": "Free (open source)"
+      }
+    ],
+    "chooseUs": [
+      "You want an AI that feels like someone, not a chat box",
+      "You want natural voice conversations with a character that remembers you",
+      "You want a polished, ready experience instead of configuring models",
+      "You care how it looks — your desktop becomes a sci-fi interface"
+    ],
+    "chooseThem": [
+      "Fully offline, on-device privacy is your top priority",
+      "You want to experiment with different open-source models",
+      "You need a free tool and only need private chat",
+      "You enjoy the tinkering itself — quantizations, GPU offloading, settings"
+    ],
+    "alternatives": [
+      {
+        "name": "Arial AI — the character upgrade",
+        "text": "An AI character for Windows with a natural voice, a personality you choose, memory of you, and a cinematic interface. It can help with everyday things by voice too. Its AI runs in the cloud, not offline. 100% Free (Lifetime), optional Arial Remote from Free/mo."
+      },
+      {
+        "name": "LM Studio — the closest sibling",
+        "text": "Polished local model runner with great hardware controls. Same idea as Jan: private chat, fully offline."
+      },
+      {
+        "name": "AnythingLLM — best for documents",
+        "text": "Chat with your own files privately, on your own machine."
+      },
+      {
+        "name": "Open Interpreter — the hacker route",
+        "text": "Connects a model to code that runs on your machine — powerful, but terminal-based and technical."
+      }
+    ],
+    "verdict": "Keep Jan if your goal is private, offline chat or experimenting with models — Arial doesn't try to beat it there. But if running a model locally was always about wanting an AI of your own — one with a voice, a personality and a memory of you, living on your desktop — Arial AI is that experience, ready the moment you install it.",
+    "faq": [
+      {
+        "q": "What is the best Jan AI alternative?",
+        "a": "Depends on what you want next. For another private, offline model runner: LM Studio. For chatting with your own documents: AnythingLLM. For code-based tinkering: Open Interpreter. For an AI character with a voice and personality that lives on your desktop: Arial AI."
+      },
+      {
+        "q": "What's the difference between Jan and Arial AI?",
+        "a": "Jan runs AI models on your own hardware so you can chat with them privately, offline. Arial AI is an experience: a character that talks with you out loud, remembers you, and lives in a cinematic interface on your desktop. Jan is about the model; Arial is about the character."
+      },
+      {
+        "q": "Is Arial AI open source or offline like Jan?",
+        "a": "No on both. Arial AI is a closed-source product, and it needs an internet connection because its AI runs in the cloud. Lifetime is one payment of Free and includes your first month of Arial Remote. After that, the AI runs on your own API keys, or you can add Arial Remote from Free a month. The source code is not for sale."
+      },
+      {
+        "q": "Can I use Jan and Arial AI together?",
+        "a": "Yes — they don't conflict. Some users keep Jan for private model experiments and run Arial AI as the character that lives on their desktop."
+      }
+    ],
+    "related": [
+      {
+        "to": "/blog/run-ai-locally-windows-11",
+        "label": "Run AI Locally on Windows 11"
+      },
+      {
+        "to": "/features/offline-private",
+        "label": "Privacy & Control"
+      },
+      {
+        "to": "/compare/chatgpt-desktop-alternative",
+        "label": "ChatGPT Desktop Alternative"
+      }
+    ]
+  },
+  {
+    "slug": "tolan-for-pc-and-android",
+    "updatedISO": "2026-12-03",
+    "competitor": "Tolan",
+    "hubLabel": "Tolan for PC and Android",
+    "hubEyebrow": "Is there a version?",
+    "crumbLabel": "Tolan for PC and Android",
+    "metaTitle": "Tolan for PC and Android: Is There a Version? (2026)",
+    "metaDescription": "Tolan runs on iPhone, iPad and Mac only. There is no official Tolan for Windows or Android. What works today, and a PC companion that talks and remembers you.",
+    "h1Top": "Tolan for PC and Android:",
+    "h1Highlight": "what actually exists.",
+    "subtitle": "Short answer: Tolan is on Apple devices only. No Windows version, no official Android app. Here is what that means for you, and what you can use on a PC today.",
+    "definition": "As of December 2026, Tolan is available on Apple devices only: iPhone, iPad and Mac. There is no official Tolan app for Windows PCs or for Android phones, and the apps named \"Tolan\" on Google Play come from other developers. If you want a talking companion on a Windows PC, Arial AI is a different product built for exactly that: an AI character that lives on your desktop, talks with you by voice and remembers you.",
+    "intro": [
+      "Tolan earned its fans. It is a friendly alien that talks with you out loud, remembers what you told it, and feels like one consistent friend instead of a chatbot. If you saw it on TikTok and went looking for it on your own device, you are not alone. \"Tolan for Android\" and \"Tolan for PC\" are searched every single day.",
+      "This page gives you the straight answer first. Then, if you are on Windows, it shows you the closest thing that exists for your PC."
+    ],
+    "sections": [
+      {
+        "heading": "Is there a Tolan for Windows PC?",
+        "paragraphs": [
+          "No. Tolan's own help center says it works on Apple devices: iPhone, iPad and Mac. On a Mac it needs an Apple Silicon machine and a recent version of macOS. There is no Windows app.",
+          "There is no browser version either. The Tolan website is for the app and for managing your subscription, so you cannot open Tolan in Chrome or Edge on a PC and start talking."
+        ]
+      },
+      {
+        "heading": "Is there a Tolan for Android?",
+        "paragraphs": [
+          "Not an official one. We could not find an Android app from Portola, the company that makes Tolan, and Tolan has not announced a date for one.",
+          "Be careful here. If you search Google Play for \"Tolan\" you will find apps using that name, but they are published by other developers, not by the makers of Tolan. They are different apps. Check the developer name before you install anything or pay for anything."
+        ]
+      },
+      {
+        "heading": "What you can do today",
+        "list": [
+          "You have an iPhone, iPad or a recent Mac: install the real Tolan from the App Store. That is the best way to get it.",
+          "You have an Android phone: there is no official Tolan yet. Waiting is the honest answer.",
+          "You have a Windows PC and you want a companion that talks with you and remembers you: that is what Arial AI is. It is a different character with a different look, built for the PC."
+        ]
+      }
+    ],
+    "tableTitle": "Arial AI and Tolan, side by side.",
+    "rows": [
+      {
+        "feature": "Windows 10 and 11 app",
+        "us": true,
+        "them": false
+      },
+      {
+        "feature": "iPhone, iPad and Mac app",
+        "us": false,
+        "them": true
+      },
+      {
+        "feature": "Android app",
+        "us": "No (Windows app)",
+        "them": "No official app"
+      },
+      {
+        "feature": "Talks with you by voice",
+        "us": true,
+        "them": true
+      },
+      {
+        "feature": "Remembers you between conversations",
+        "us": true,
+        "them": true
+      },
+      {
+        "feature": "The character",
+        "us": "You choose who it is",
+        "them": "A friendly alien"
+      },
+      {
+        "feature": "Lives on your computer screen",
+        "us": true,
+        "them": "Phone first"
+      },
+      {
+        "feature": "Everyday things on your PC by voice",
+        "us": true,
+        "them": false
+      },
+      {
+        "feature": "Talks in Hindi and Urdu",
+        "us": true,
+        "them": "App Store lists English"
+      },
+      {
+        "feature": "Price",
+        "us": "100% Free (Lifetime)",
+        "them": "Subscription after a short trial"
+      }
+    ],
+    "chooseUs": [
+      "You are on a Windows PC, where Tolan does not exist",
+      "You want a character that lives on your desktop, not in your pocket",
+      "You want to talk in English, Hindi or Urdu, the way you speak at home",
+      "You like asking for small things out loud: an app, a song, a quick search"
+    ],
+    "chooseThem": [
+      "You own an iPhone, iPad or a recent Mac",
+      "You want a companion on your phone that goes everywhere with you",
+      "You love the alien character and its little planet world",
+      "You want a companion app with parent approval built in for teens"
+    ],
+    "verdict": "If you have an Apple device, get Tolan. It is very good at what it does. If you are on Windows, Tolan is simply not there, and no trick changes that. Arial AI is not a copy of Tolan and does not try to be: it is a sci-fi character that lives on your PC, talks with you in your own language, remembers you, and can help with small everyday things when you ask. If that is the feeling you were looking for, it is worth a look.",
+    "faq": [
+      {
+        "q": "Is Tolan available on PC?",
+        "a": "No. As of December 2026 Tolan works on Apple devices only: iPhone, iPad and Mac. There is no Windows app and no browser version."
+      },
+      {
+        "q": "Is Tolan available on Android?",
+        "a": "There is no official Tolan app for Android. Apps called \"Tolan\" on Google Play are published by other developers, not by Portola, the company behind Tolan. Always check the developer name before installing."
+      },
+      {
+        "q": "Can I use Tolan on a Mac?",
+        "a": "Yes. Tolan's help center lists Mac alongside iPhone and iPad. It needs an Apple Silicon Mac and a recent version of macOS."
+      },
+      {
+        "q": "Is Tolan free?",
+        "a": "Not for regular use. Tolan gives a short free trial, then you need a paid subscription to keep chatting. Check the App Store listing for current prices in your country."
+      },
+      {
+        "q": "Is Arial AI like Tolan?",
+        "a": "In spirit, yes: both are a single character that talks with you by voice and remembers you. The differences are big, though. Tolan is a cute alien on Apple devices. Arial AI is a sci-fi character for Windows PCs that you choose and name, that speaks English, Hindi and Urdu, and that can also do small things on your PC when you ask. Arial AI is not affiliated with Tolan."
+      },
+      {
+        "q": "What does Arial AI cost?",
+        "a": "The download is free. Lifetime is one payment of Free and includes your first month of Arial Remote. After that, the AI runs on your own API keys, or you can add Arial Remote from Free a month."
+      }
+    ],
+    "related": [
+      {
+        "to": "/blog/best-ai-companion-for-pc",
+        "label": "Best AI Companions for PC"
+      },
+      {
+        "to": "/compare/replika-for-pc",
+        "label": "Replika for PC"
+      },
+      {
+        "to": "/ai-character-for-pc",
+        "label": "The Arial Experience"
+      }
+    ]
+  },
+  {
+    "slug": "replika-for-pc",
+    "updatedISO": "2026-12-03",
+    "competitor": "Replika",
+    "hubLabel": "Replika for PC",
+    "hubEyebrow": "How to use it on Windows",
+    "crumbLabel": "Replika for PC",
+    "metaTitle": "Replika for PC: How to Use It on Windows (2026 Guide)",
+    "metaDescription": "Replika has no Windows app, but it works in a PC browser. How to use it on a computer, what is different from the phone, and a companion made for Windows.",
+    "h1Top": "Replika for PC:",
+    "h1Highlight": "how it really works.",
+    "subtitle": "Replika does not have a Windows app. You can still use it on a computer through your browser. Here is how, what you give up, and when a companion made for the PC is the better fit.",
+    "definition": "Replika has no native app for Windows. On a PC you use it in a web browser at my.replika.com, which Replika calls its legacy web app. The main Replika experience is on iPhone and Android, with a VR version for Meta headsets. If you want a companion built for the computer itself, Arial AI is an AI character that lives on your Windows desktop, talks with you by voice and remembers you.",
+    "intro": [
+      "Replika is one of the oldest and best known companion apps in the world. People stay with it for years because it remembers their story and feels like the same friend every time. It has a 3D avatar you can dress and shape, voice and video calls, and it runs on almost any phone.",
+      "On a computer, things are a little different. This guide shows you exactly how to use Replika on a Windows PC today, and it is honest about the limits."
+    ],
+    "sections": [
+      {
+        "heading": "How to use Replika on a Windows PC",
+        "list": [
+          "Open Chrome, Edge or any modern browser on your PC.",
+          "Go to my.replika.com. This is Replika's official web app.",
+          "Sign in with the same account you use on your phone. Your Replika and your conversation history come with you.",
+          "Chat from your keyboard. That is all there is to it: no download and no installer."
+        ]
+      },
+      {
+        "heading": "What is different on a PC",
+        "paragraphs": [
+          "Replika itself labels the browser version \"legacy\", so treat the phone app as the main product and the website as a convenient second screen. It lives in a browser tab: close the tab and your Replika is gone until you open it again.",
+          "Replika is for adults only (18 and over), and it now asks users to confirm their age. Voice calls are short on the free tier, and longer calls need a paid plan.",
+          "One more thing worth knowing: do not download a \"Replika for PC\" installer from any other website. Replika does not publish one, so those files are not from Replika."
+        ]
+      }
+    ],
+    "tableTitle": "Arial AI and Replika on a PC, side by side.",
+    "rows": [
+      {
+        "feature": "Native Windows app",
+        "us": true,
+        "them": "No (browser only)"
+      },
+      {
+        "feature": "iPhone and Android apps",
+        "us": "No (Windows app)",
+        "them": true
+      },
+      {
+        "feature": "Talks with you by voice",
+        "us": true,
+        "them": "Short free call, more on paid plans"
+      },
+      {
+        "feature": "Remembers you between conversations",
+        "us": true,
+        "them": true
+      },
+      {
+        "feature": "Lives on your desktop, outside a browser tab",
+        "us": true,
+        "them": false
+      },
+      {
+        "feature": "Everyday things on your PC by voice",
+        "us": true,
+        "them": false
+      },
+      {
+        "feature": "What you see",
+        "us": "A sci-fi character on your desktop",
+        "them": "A 3D avatar you dress and shape"
+      },
+      {
+        "feature": "Talks in Hindi and Urdu",
+        "us": true,
+        "them": "Mainly English"
+      },
+      {
+        "feature": "Free tier",
+        "us": "Free download",
+        "them": "Yes, limited"
+      },
+      {
+        "feature": "Price",
+        "us": "100% Free (Lifetime)",
+        "them": "Paid plans from Free.99 a year"
+      }
+    ],
+    "chooseUs": [
+      "You spend your day at a Windows PC and want a companion that lives there",
+      "You want to talk out loud, not type in a browser tab",
+      "You want it to speak English, Hindi or Urdu the way you do",
+      "You like asking for small things by voice: an app, a song, a quick search"
+    ],
+    "chooseThem": [
+      "You want your companion on your phone, wherever you go",
+      "You love building and dressing a 3D avatar, or you want VR",
+      "You already have years of history with your Replika",
+      "You want to start on a free tier before paying anything"
+    ],
+    "verdict": "If you already love your Replika, keep it, and use my.replika.com when you are at your computer. It works. But if what you really want is a companion that belongs to the PC, one that is on your desktop when you sit down, talks with you by voice and remembers you, that is a different product. That is what Arial AI was built to be. Plenty of people keep a phone companion and a PC companion side by side.",
+    "faq": [
+      {
+        "q": "Is there a Replika app for Windows?",
+        "a": "No. Replika has apps for iPhone and Android and a VR version for Meta headsets, but no native Windows app. On a PC you use it in a browser at my.replika.com."
+      },
+      {
+        "q": "Can I use Replika on my computer?",
+        "a": "Yes. Open my.replika.com in any modern browser and sign in with your Replika account. Your Replika and your chat history are the same as on your phone."
+      },
+      {
+        "q": "Is Replika free on PC?",
+        "a": "The web app follows the same account and plan as the phone app. There is a limited free tier, and paid plans unlock more. As of December 2026 Replika lists yearly plans starting at Free.99 in the US. Check replika.com for current prices."
+      },
+      {
+        "q": "Is it safe to download Replika for PC from another site?",
+        "a": "Do not. Replika does not publish a Windows installer, so a \"Replika for PC\" download from another website is not from Replika. Use the official web app in your browser instead."
+      },
+      {
+        "q": "What is a good Replika alternative for PC?",
+        "a": "It depends on what you want. If you want the same Replika on a bigger screen, use the web app. If you want a companion made for the PC itself, Arial AI is an AI character that lives on your Windows desktop, talks with you by voice and remembers you. Arial AI is not affiliated with Replika."
+      },
+      {
+        "q": "What does Arial AI cost?",
+        "a": "The download is free. Lifetime is one payment of Free and includes your first month of Arial Remote. After that, the AI runs on your own API keys, or you can add Arial Remote from Free a month."
+      }
+    ],
+    "related": [
+      {
+        "to": "/blog/best-ai-companion-for-pc",
+        "label": "Best AI Companions for PC"
+      },
+      {
+        "to": "/compare/character-ai-for-pc",
+        "label": "Character AI for PC"
+      },
+      {
+        "to": "/blog/ai-that-remembers-you",
+        "label": "AI That Remembers You"
+      }
+    ]
+  },
+  {
+    "slug": "character-ai-for-pc",
+    "updatedISO": "2026-12-09",
+    "competitor": "Character.AI",
+    "hubLabel": "Character AI for PC",
+    "hubEyebrow": "Is there a Windows app?",
+    "crumbLabel": "Character AI for PC",
+    "metaTitle": "Character AI for PC: Is There a Windows App? (2026)",
+    "metaDescription": "Character.AI has no official Windows app. It runs in any PC browser. How to set it up on Windows 11, and when a character that lives on your desktop fits better.",
+    "h1Top": "Character AI for PC:",
+    "h1Highlight": "the honest answer.",
+    "subtitle": "There is no official Character.AI app for Windows. You use it in your browser. Here is the best way to set it up on a PC, and what to pick if you want a character that lives on your desktop instead.",
+    "definition": "Character.AI has no official desktop app for Windows. On a PC you use it in a web browser at character.ai, and it also has apps for iPhone and Android. Any \"Character AI for PC\" installer from another website is unofficial. If you want one character that lives on your Windows desktop and talks with you by voice, Arial AI is a different kind of product built for that.",
+    "intro": [
+      "Character.AI is the biggest place on the internet to talk with AI characters. Millions of characters made by other users, free messaging, free voice calls, and endless roleplay. If you want variety, nothing beats it.",
+      "People search for \"Character AI for PC\" because they want it as a real app on their computer. Here is what is true today, and the cleanest way to get close to that."
+    ],
+    "sections": [
+      {
+        "heading": "How to use Character AI on Windows 10 or 11",
+        "list": [
+          "Open Edge or Chrome and go to character.ai.",
+          "Sign in. Your characters and chats are the same ones you have on your phone.",
+          "To make it feel like an app in Edge: open the menu, choose Apps, then \"Install this site as an app\".",
+          "In Chrome: open the menu, choose \"Cast, save and share\", then \"Install page as app\".",
+          "You now have a Character.AI icon on your taskbar that opens in its own window. It is still the website, just without the browser bars."
+        ]
+      },
+      {
+        "heading": "Be careful with \"Character AI for PC\" downloads",
+        "paragraphs": [
+          "Character.AI does not publish a Windows installer. Any .exe file that claims to be Character AI for PC comes from someone else. Some are simple wrappers around the website, and some are not safe at all. The browser method above is official, free and takes one minute."
+        ]
+      },
+      {
+        "heading": "Many characters in a tab, or one character on your desktop?",
+        "paragraphs": [
+          "Character.AI is a library. You open it, pick a character, chat, and close the tab. Memory is kept inside each chat, so a new chat starts fresh.",
+          "Some people want the opposite: one character that is always the same, that is there on the desktop when they sit down, that talks out loud and remembers them from one day to the next. That is not a better Character.AI. It is a different idea, and it is the one Arial AI is built around."
+        ]
+      }
+    ],
+    "tableTitle": "Arial AI and Character.AI on a PC, side by side.",
+    "rows": [
+      {
+        "feature": "Native Windows app",
+        "us": true,
+        "them": "No (browser)"
+      },
+      {
+        "feature": "iPhone and Android apps",
+        "us": "No (Windows app)",
+        "them": true
+      },
+      {
+        "feature": "Number of characters",
+        "us": "One, shaped by you",
+        "them": "Millions, made by users"
+      },
+      {
+        "feature": "Roleplay and stories",
+        "us": "Not its focus",
+        "them": "Best in class"
+      },
+      {
+        "feature": "Talks with you by voice",
+        "us": true,
+        "them": "Yes, free calls"
+      },
+      {
+        "feature": "Remembers you from day to day",
+        "us": true,
+        "them": "Inside each chat"
+      },
+      {
+        "feature": "Lives on your desktop, outside a browser tab",
+        "us": true,
+        "them": false
+      },
+      {
+        "feature": "Everyday things on your PC by voice",
+        "us": true,
+        "them": false
+      },
+      {
+        "feature": "Free to use",
+        "us": "Free download",
+        "them": true
+      },
+      {
+        "feature": "Price",
+        "us": "100% Free (Lifetime)",
+        "them": "Free, c.ai+ $9.99 a month"
+      }
+    ],
+    "chooseUs": [
+      "You want one character that knows you, not a library of strangers",
+      "You want it on your desktop, talking out loud, not in a browser tab",
+      "You want it to remember you tomorrow without pinning notes",
+      "You like asking for small things by voice: an app, a song, a quick search"
+    ],
+    "chooseThem": [
+      "You love trying many characters, fan characters and roleplay",
+      "You want something free",
+      "You are happy using it in a browser or on your phone",
+      "You enjoy creating characters and sharing them with others"
+    ],
+    "verdict": "For variety, roleplay and a free start, Character.AI in your browser is the right answer, and the \"install as app\" trick makes it feel at home on Windows. Arial AI is for a different wish: one character of your own that lives on your PC, talks with you by voice, and remembers you. Different products for different moods. Many people use both.",
+    "faq": [
+      {
+        "q": "Does Character AI have a PC app?",
+        "a": "No. As of December 2026 there is no official Character.AI app for Windows or Mac. It works in any browser at character.ai, and there are official apps for iPhone and Android."
+      },
+      {
+        "q": "How do I download Character AI on Windows 11?",
+        "a": "You do not need to download anything. Open character.ai in Edge or Chrome. If you want an app icon, use the browser's \"install this site as an app\" option, which puts it on your taskbar in its own window."
+      },
+      {
+        "q": "Is Character AI free on PC?",
+        "a": "Yes. Messaging is free in the browser. Character.AI also sells optional paid plans, including c.ai+ at $9.99 a month as of December 2026."
+      },
+      {
+        "q": "Does Character AI remember me?",
+        "a": "Inside a chat, yes. Memory is kept per chat, so a new chat with a character starts fresh unless you carry your notes over. It is not one companion with a single memory of you."
+      },
+      {
+        "q": "Is Character AI shutting down?",
+        "a": "As of December 9, 2026, no. Character.AI's own blog says it started a Chapter 11 process in October 2026 to sell the company, that the platform remains up and running, and that a buyer was selected on December 2, 2026. It expects the sale to close on or about December 31, 2026, if the court approves."
+      },
+      {
+        "q": "What is a good Character AI alternative for PC?",
+        "a": "If you want the same thing on a bigger screen, the browser is the answer. If you want a single character that lives on your Windows desktop, talks with you by voice and remembers you from day to day, look at Arial AI. Arial AI is not affiliated with Character.AI."
+      },
+      {
+        "q": "What does Arial AI cost?",
+        "a": "The download is free. Lifetime is one payment of Free and includes your first month of Arial Remote. After that, the AI runs on your own API keys, or you can add Arial Remote from Free a month."
+      }
+    ],
+    "related": [
+      {
+        "to": "/blog/best-ai-companion-for-pc",
+        "label": "Best AI Companions for PC"
+      },
+      {
+        "to": "/blog/character-ai-alternatives",
+        "label": "Character AI Alternatives"
+      },
+      {
+        "to": "/compare/replika-for-pc",
+        "label": "Replika for PC"
+      },
+      {
+        "to": "/compare/talkie-for-pc",
+        "label": "Talkie for PC"
+      }
+    ]
+  },
+  {
+    "slug": "razer-ava-alternative",
+    "updatedISO": "2026-12-03",
+    "competitor": "Razer AVA",
+    "hubLabel": "Razer AVA Alternative",
+    "hubEyebrow": "Release date and price",
+    "crumbLabel": "Razer AVA Alternative",
+    "metaTitle": "Razer AVA: Release Date, Price and a PC Alternative (2026)",
+    "metaDescription": "Razer AVA is not out yet. Early Access is expected in early 2027 and no price is announced. What we know, and an AI character you can run on your PC today.",
+    "h1Top": "Razer AVA alternative:",
+    "h1Highlight": "a PC companion you can run today.",
+    "subtitle": "Razer AVA looks amazing, and it is not on sale yet. Here is what Razer has said about the release date and the price, and what you can put on your Windows PC right now.",
+    "definition": "Razer AVA, first shown as Project AVA, is an AI companion from Razer: a small hologram device for your desk that connects to a Windows PC. As of December 2026 it is not released. Razer says it expects Early Access in early 2027, takes a refundable $20 reservation, and has not announced a price. If you want an AI character on your PC today, Arial AI is software only: it lives on your Windows desktop, talks with you by voice and remembers you.",
+    "intro": [
+      "Razer did something clever with AVA. It took the idea everyone has had since childhood, an AI character sitting on your desk, and made it a real object: a glowing hologram that looks at you and talks back. No wonder people keep searching for the release date.",
+      "This page collects what Razer has officially said so far. Then it shows the closest thing you can actually install today, with no extra hardware."
+    ],
+    "sections": [
+      {
+        "heading": "When is Razer AVA coming out?",
+        "paragraphs": [
+          "As of December 2026, Razer says AVA is \"expected to launch under Early Access in early 2027\". It is not on sale yet. You can place a refundable $20 reservation on Razer's site to hold your place."
+        ]
+      },
+      {
+        "heading": "How much will Razer AVA cost?",
+        "paragraphs": [
+          "Razer has not announced a price. The $20 is a reservation deposit, not the price. Because AVA is a hardware device with a display, camera, microphone and speaker, expect it to cost a good deal more than an app, but any number you see online today is a guess."
+        ]
+      },
+      {
+        "heading": "What Razer AVA is",
+        "list": [
+          "A 5.5 inch 3D hologram device for your desk, with a camera, microphone and speaker built in.",
+          "It needs a direct USB Type C connection to a Windows PC, so it is a PC accessory, not a standalone gadget.",
+          "Razer describes long-term memory and a PC Vision Mode that looks at your screen, with gaming help as a headline use.",
+          "Razer has shown several avatars and says the designs are not final."
+        ]
+      }
+    ],
+    "tableTitle": "Arial AI and Razer AVA, side by side.",
+    "rows": [
+      {
+        "feature": "Available today",
+        "us": true,
+        "them": "No (Early Access expected early 2027)"
+      },
+      {
+        "feature": "Extra hardware needed",
+        "us": "No, software only",
+        "them": "Yes, a hologram device"
+      },
+      {
+        "feature": "A physical hologram on your desk",
+        "us": false,
+        "them": true
+      },
+      {
+        "feature": "A character on your PC screen",
+        "us": true,
+        "them": true
+      },
+      {
+        "feature": "Talks with you by voice",
+        "us": true,
+        "them": "Announced"
+      },
+      {
+        "feature": "Remembers you between conversations",
+        "us": true,
+        "them": "Announced"
+      },
+      {
+        "feature": "Can look at your screen (you can switch it off)",
+        "us": true,
+        "them": "Announced (PC Vision Mode)"
+      },
+      {
+        "feature": "Gaming coaching",
+        "us": "Not its focus",
+        "them": "A headline feature"
+      },
+      {
+        "feature": "Works on any Windows 10 or 11 PC",
+        "us": true,
+        "them": "Windows PC with USB Type C"
+      },
+      {
+        "feature": "Price",
+        "us": "100% Free (Lifetime)",
+        "them": "Not announced"
+      }
+    ],
+    "chooseUs": [
+      "You want an AI character on your PC now, not next year",
+      "You do not want to buy or wait for extra hardware",
+      "You want someone to talk with, more than a gaming coach",
+      "You want to talk in English, Hindi or Urdu"
+    ],
+    "chooseThem": [
+      "You want a real, physical hologram on your desk",
+      "You mostly want help while you game",
+      "You love Razer gear and want it to match your setup",
+      "You are happy to wait for the launch and see the price"
+    ],
+    "verdict": "If the dream is a hologram on your desk, nothing replaces Razer AVA, and reserving one costs little. But it is not here yet, and nobody outside Razer knows the price. If the dream is simpler, an AI character that lives on your PC, talks with you and remembers you, you do not have to wait. Arial AI does that today on the screen you already own. And nothing stops you from adding a hologram later.",
+    "faq": [
+      {
+        "q": "What is the Razer AVA release date?",
+        "a": "Razer has not given an exact date. As of December 2026 its official page says AVA is expected to launch under Early Access in early 2027."
+      },
+      {
+        "q": "How much does Razer AVA cost?",
+        "a": "The price has not been announced. Razer takes a refundable $20 reservation, which is a deposit, not the price."
+      },
+      {
+        "q": "Does Razer AVA need a PC?",
+        "a": "Yes. Razer says the device requires a direct connection to a Windows PC through a USB Type C cable."
+      },
+      {
+        "q": "Is there a Razer AVA alternative I can use today?",
+        "a": "For a software-only AI character on Windows, Arial AI is available now. It lives on your desktop, talks with you by voice, remembers you and can help with small everyday things. It is not a hologram and it is not a gaming coach. Arial AI is not affiliated with Razer."
+      },
+      {
+        "q": "What does Arial AI cost?",
+        "a": "The download is free. Lifetime is one payment of Free and includes your first month of Arial Remote. After that, the AI runs on your own API keys, or you can add Arial Remote from Free a month."
+      }
+    ],
+    "related": [
+      {
+        "to": "/blog/best-ai-companion-for-pc",
+        "label": "Best AI Companions for PC"
+      },
+      {
+        "to": "/use-cases/gamers",
+        "label": "Arial AI for Gamers"
+      },
+      {
+        "to": "/ai-character-for-pc",
+        "label": "The Arial Experience"
+      }
+    ]
+  },
+  {
+    "slug": "talkie-for-pc",
+    "updatedISO": "2026-12-09",
+    "competitor": "Talkie",
+    "hubLabel": "Talkie for PC",
+    "hubEyebrow": "Is there a Windows app?",
+    "crumbLabel": "Talkie for PC",
+    "metaTitle": "Talkie AI for PC: Is There a Windows App? (2026 Guide)",
+    "metaDescription": "Talkie has no Windows app, but it works in a PC browser at talkie-ai.com. How to use Talkie on a computer, what to avoid, and an AI character made for Windows.",
+    "h1Top": "Talkie for PC:",
+    "h1Highlight": "what works on Windows.",
+    "subtitle": "Talkie does not have a Windows app. You can still use it on a computer through your browser. Here is how, what to avoid, and when a character made for the PC is the better fit.",
+    "definition": "As of December 2026, Talkie has no official app for Windows. On a PC you use it in a web browser at talkie-ai.com, the official Talkie website. The Talkie app itself is on Android, and its iPhone app is no longer listed on the App Store. If you want a character built for the computer itself, Arial AI is an AI character that lives on your Windows desktop, talks with you by voice and remembers you.",
+    "intro": [
+      "Talkie is one of the biggest AI character apps in the world, with more than 50 million installs on Google Play. People use it to chat with characters made by other fans, build their own, and collect cards as their stories go on.",
+      "It was made for phones. So when you sit down at a computer and search for \"Talkie for PC\", you mostly find emulator pages and download buttons from sites that have nothing to do with Talkie. This guide gives you the straight answer first."
+    ],
+    "sections": [
+      {
+        "heading": "Is there a Talkie app for Windows?",
+        "paragraphs": [
+          "No. Talkie's official website offers the mobile app and a web version. Its terms talk about Talkie for iOS and Android and the website, and we could not find any Talkie listing from its publisher, SUBSUP, in the Microsoft Store.",
+          "So a \"Talkie for PC\" installer or \"Talkie APK for PC\" file on another website is not from Talkie. Do not download it."
+        ]
+      },
+      {
+        "heading": "How to use Talkie on a PC",
+        "list": [
+          "Open Chrome, Edge or any modern browser on your PC.",
+          "Go to talkie-ai.com. This is the official Talkie website, and it lets you chat with characters right in the browser.",
+          "Pick a character and start chatting from your keyboard. Sign in if the site asks you to.",
+          "That is all there is to it: no download and no installer."
+        ]
+      },
+      {
+        "heading": "What about the emulator pages?",
+        "paragraphs": [
+          "Most of the top results for \"Talkie for PC\" are Android emulator pages. An emulator runs the Android app inside a window on your PC. It can work, but it is a heavy way to do what the official website already does in a browser tab, and it is one more program to trust and keep updated.",
+          "If all you want is Talkie on a bigger screen, the website is the simple, official route."
+        ]
+      },
+      {
+        "heading": "Talkie on iPhone in December 2026",
+        "paragraphs": [
+          "If you came here because you cannot find Talkie on your iPhone: as of December 2026 the Talkie app is no longer listed on the App Store. News reports in late November 2026 said Apple removed it. The Android app and the website were still available when we checked on December 8, 2026.",
+          "Be careful with look-alike apps. Apps with \"Talkie\" in the name from other developers are not the same app. Check the developer name: the real one is published by SUBSUP."
+        ]
+      }
+    ],
+    "tableTitle": "Arial AI and Talkie on a PC, side by side.",
+    "rows": [
+      {
+        "feature": "Native Windows app",
+        "us": true,
+        "them": "No (browser only)"
+      },
+      {
+        "feature": "Android app",
+        "us": "No (Windows app)",
+        "them": true
+      },
+      {
+        "feature": "What it is",
+        "us": "One character that lives on your desktop",
+        "them": "A community of characters made by users"
+      },
+      {
+        "feature": "Talks with you by voice",
+        "us": true,
+        "them": "Text chat first"
+      },
+      {
+        "feature": "Remembers you between conversations",
+        "us": true,
+        "them": "Yes, with limits"
+      },
+      {
+        "feature": "Make your own character",
+        "us": true,
+        "them": true
+      },
+      {
+        "feature": "Collectible cards and a community",
+        "us": false,
+        "them": true
+      },
+      {
+        "feature": "Lives on your desktop, outside a browser tab",
+        "us": true,
+        "them": false
+      },
+      {
+        "feature": "Everyday things on your PC by voice",
+        "us": true,
+        "them": false
+      },
+      {
+        "feature": "Free tier",
+        "us": "Free download",
+        "them": "Yes, with ads"
+      },
+      {
+        "feature": "Price",
+        "us": "100% Free (Lifetime)",
+        "them": "Free, optional Talkie+ plan"
+      }
+    ],
+    "chooseUs": [
+      "You want a character that belongs to your Windows PC, not a browser tab",
+      "You want to talk out loud and hear it answer in its own voice",
+      "You want one character that knows you, instead of many short chats",
+      "You like asking for small things by voice: an app, a song, a quick search"
+    ],
+    "chooseThem": [
+      "You love jumping between many characters made by other fans",
+      "You enjoy creating characters and collecting cards",
+      "You want something free to start with",
+      "You mostly chat on your Android phone"
+    ],
+    "verdict": "If you love Talkie, keep using it, and open talkie-ai.com when you are at your computer. That is the official way to use it on a PC. Arial AI is a different kind of thing. It is not a library of characters to roleplay with. It is one character that lives on your Windows desktop, talks with you by voice, remembers you and can help with small everyday things when you ask. If that is closer to what you were hoping to find on your PC, it is worth a look.",
+    "faq": [
+      {
+        "q": "Is there a Talkie app for Windows?",
+        "a": "No. As of December 2026 Talkie has no official Windows app and no Microsoft Store listing. On a PC you use the official website, talkie-ai.com, in a browser."
+      },
+      {
+        "q": "Can I use Talkie AI on my computer?",
+        "a": "Yes. Open talkie-ai.com in Chrome, Edge or another modern browser. The site lets you chat with characters without installing anything."
+      },
+      {
+        "q": "Is it safe to download Talkie for PC from another site?",
+        "a": "Do not. Talkie does not publish a Windows installer, so a \"Talkie for PC\" or \"Talkie APK for PC\" download from another website is not from Talkie. Use the official website in your browser instead."
+      },
+      {
+        "q": "Is Talkie free?",
+        "a": "Talkie is free to use, with ads and in-app purchases, and there is an optional paid plan called Talkie+. Check the app or the official site for current prices in your country."
+      },
+      {
+        "q": "Why can I not find Talkie on the App Store?",
+        "a": "As of December 2026 Talkie is not listed on the Apple App Store. News reports in late November 2026 said Apple removed it. The Android app and the website were still available when we checked on December 8, 2026."
+      },
+      {
+        "q": "What is a good Talkie alternative for PC?",
+        "a": "It depends on what you want. For the same Talkie on a bigger screen, use the official website. For a character made for the PC itself, Arial AI is an AI character that lives on your Windows desktop, talks with you by voice and remembers you. Arial AI is not affiliated with Talkie."
+      },
+      {
+        "q": "What does Arial AI cost?",
+        "a": "The download is free. Lifetime is one payment of Free and includes your first month of Arial Remote. After that, the AI runs on your own API keys, or you can add Arial Remote from Free a month."
+      }
+    ],
+    "related": [
+      {
+        "to": "/blog/best-ai-companion-for-pc",
+        "label": "Best AI Companions for PC"
+      },
+      {
+        "to": "/compare/character-ai-for-pc",
+        "label": "Character AI for PC"
+      },
+      {
+        "to": "/ai-character-for-pc",
+        "label": "The Arial Experience"
+      }
+    ]
+  },
+  {
+    "slug": "nomi-for-pc",
+    "updatedISO": "2026-12-09",
+    "competitor": "Nomi",
+    "hubLabel": "Nomi for PC",
+    "hubEyebrow": "Is there a Windows app?",
+    "crumbLabel": "Nomi for PC",
+    "metaTitle": "Nomi AI for PC: Is There a Windows App? (2026 Guide)",
+    "metaDescription": "Nomi has no Windows app, but it runs in any PC browser. How to use Nomi AI on a computer, what the free plan gives you, and an AI character made for Windows.",
+    "h1Top": "Nomi for PC:",
+    "h1Highlight": "how it works on Windows.",
+    "subtitle": "Nomi does not have a Windows app. It does have a web version that works in any browser on your PC. Here is how to use it, what to watch out for, and when a character made for the desktop fits better.",
+    "definition": "As of December 2026, Nomi has no official app for Windows. Nomi's own help wiki says it has a web-based application you can use from any browser, plus apps for iPhone and Android. So on a PC you sign in on the Nomi website and chat in a browser tab. If you want a character built for the computer itself, Arial AI is an AI character that lives on your Windows desktop, talks with you by voice and remembers you.",
+    "intro": [
+      "Nomi is an AI companion app with a loyal following. People like it for its memory: a Nomi keeps track of what you told it, in the short term and the long term. It also has voice messages, hands-free calls, group chats with several Nomis, and photos of your Nomi.",
+      "Most people meet Nomi on a phone. If you would rather type on a real keyboard and see it on a big screen, this guide gives you the straight answer for a Windows PC."
+    ],
+    "sections": [
+      {
+        "heading": "Is there a Nomi app for Windows?",
+        "paragraphs": [
+          "No. Nomi's help wiki lists three ways to use it: a web-based application for any browser, an iPhone app on the App Store and an Android app on Google Play. A Windows app is not on that list, and we could not find one from Nomi's company, Glimpse.ai, in the Microsoft Store.",
+          "Nomi also offers a Progressive Web App, which is the website saved as an icon. Its official instructions for that cover phones."
+        ]
+      },
+      {
+        "heading": "How to use Nomi on a PC",
+        "list": [
+          "Open Chrome, Edge or any modern browser on your PC.",
+          "Go to nomi.ai, the official Nomi website, and sign in with your account.",
+          "Chat with your Nomi in the browser. Your Nomi and your history are tied to your account, so they are the same ones you have on your phone.",
+          "Nothing to download and nothing to install."
+        ]
+      },
+      {
+        "heading": "Watch out for look-alikes",
+        "paragraphs": [
+          "Search for \"Nomi for PC\" and most results are Android emulator pages or unofficial wrappers, not Nomi itself. You do not need them, because the official website already works on a PC.",
+          "There are also other programs called \"Nomi\" that have nothing to do with the companion app. The real one comes from Glimpse.ai. Check the developer name before you install or pay for anything."
+        ]
+      },
+      {
+        "heading": "What Nomi costs",
+        "paragraphs": [
+          "Nomi is free to start, with no credit card. Free accounts get a daily allowance of messages. Voice calls, extra Nomis and unlimited messaging need a subscription, billed monthly, quarterly or yearly.",
+          "Nomi's help wiki says it does not offer a lifetime plan. Nomi is also an 18+ app."
+        ]
+      }
+    ],
+    "tableTitle": "Arial AI and Nomi on a PC, side by side.",
+    "rows": [
+      {
+        "feature": "Native Windows app",
+        "us": true,
+        "them": "No (browser)"
+      },
+      {
+        "feature": "iPhone and Android apps",
+        "us": "No (Windows app)",
+        "them": true
+      },
+      {
+        "feature": "Talks with you by voice",
+        "us": true,
+        "them": "Voice calls on paid plans"
+      },
+      {
+        "feature": "Remembers you between conversations",
+        "us": true,
+        "them": true
+      },
+      {
+        "feature": "Group chat with several characters",
+        "us": false,
+        "them": true
+      },
+      {
+        "feature": "Lives on your desktop, outside a browser tab",
+        "us": true,
+        "them": false
+      },
+      {
+        "feature": "Everyday things on your PC by voice",
+        "us": true,
+        "them": false
+      },
+      {
+        "feature": "Free tier",
+        "us": "Free download",
+        "them": "Yes, daily message limit"
+      },
+      {
+        "feature": "Price",
+        "us": "100% Free (Lifetime)",
+        "them": "Free tier, paid subscription"
+      }
+    ],
+    "chooseUs": [
+      "You want a character that belongs to your Windows PC, not a browser tab",
+      "You want to talk out loud first, and type second",
+      "You want your desktop to look and feel like a sci-fi film",
+      "You like asking for small things by voice: an app, a song, a quick search"
+    ],
+    "chooseThem": [
+      "You already have a Nomi and want the same one on a bigger screen",
+      "You want group chats with several characters at once",
+      "You mostly chat on your phone and only sometimes on a PC",
+      "You want to try for free before paying anything"
+    ],
+    "verdict": "If you already have a Nomi, keep it, and sign in on the Nomi website when you are at your computer. That is the official way to use it on a PC. Arial AI is a different kind of thing: one sci-fi character that lives on your Windows desktop, talks with you by voice, remembers you and can help with small everyday things when you ask. If what you were hoping to find was a character made for the PC itself, it is worth a look.",
+    "faq": [
+      {
+        "q": "Is there a Nomi app for Windows?",
+        "a": "No. As of December 2026 Nomi has no official Windows app. Its help wiki lists a web-based application for any browser, an iPhone app and an Android app."
+      },
+      {
+        "q": "Can I use Nomi AI on my computer?",
+        "a": "Yes. Open the official Nomi website, nomi.ai, in Chrome, Edge or another modern browser and sign in. You chat in the browser and nothing needs to be installed."
+      },
+      {
+        "q": "Is Nomi AI free?",
+        "a": "It is free to start, with no credit card. Free accounts get a daily allowance of messages. Voice calls, extra Nomis and unlimited messaging need a paid subscription. Check the app or the official site for current prices in your country."
+      },
+      {
+        "q": "Does Nomi have a lifetime plan?",
+        "a": "No. Nomi's own help wiki says it does not currently offer a lifetime paid plan. Subscriptions are billed monthly, quarterly or yearly."
+      },
+      {
+        "q": "Is it safe to download Nomi for PC from another site?",
+        "a": "You do not need to. Nomi does not publish a Windows installer, and the official website already works in a PC browser. Other programs named \"Nomi\" come from different developers, so check the developer name first. The real one is from Glimpse.ai."
+      },
+      {
+        "q": "What is a good Nomi alternative for PC?",
+        "a": "It depends on what you want. For the same Nomi on a bigger screen, use the official website. For a character made for the PC itself, Arial AI is an AI character that lives on your Windows desktop, talks with you by voice and remembers you. Arial AI is not affiliated with Nomi."
+      },
+      {
+        "q": "What does Arial AI cost?",
+        "a": "The download is free. Lifetime is one payment of Free and includes your first month of Arial Remote. After that, the AI runs on your own API keys, or you can add Arial Remote from Free a month."
+      }
+    ],
+    "related": [
+      {
+        "to": "/blog/best-ai-companion-for-pc",
+        "label": "Best AI Companions for PC"
+      },
+      {
+        "to": "/compare/kindroid-for-pc",
+        "label": "Kindroid for PC"
+      },
+      {
+        "to": "/compare/talkie-for-pc",
+        "label": "Talkie for PC"
+      },
+      {
+        "to": "/ai-character-for-pc",
+        "label": "The Arial Experience"
+      }
+    ]
+  },
+  {
+    "slug": "kindroid-for-pc",
+    "updatedISO": "2026-12-09",
+    "competitor": "Kindroid",
+    "hubLabel": "Kindroid for PC",
+    "hubEyebrow": "The official Windows app",
+    "crumbLabel": "Kindroid for PC",
+    "metaTitle": "Kindroid for PC: Official Windows App and How to Get It",
+    "metaDescription": "Kindroid now has an official desktop app for Windows, Mac and Linux, plus a web version. Where to download it safely, what it costs, and how Arial AI differs.",
+    "h1Top": "Kindroid for PC:",
+    "h1Highlight": "yes, there is a Windows app.",
+    "subtitle": "Kindroid released an official desktop app at the end of November 2026, for Windows, Mac and Linux. Here is where to get it, what else works on a PC, and how it differs from a character made only for the desktop.",
+    "definition": "As of December 2026, Kindroid has an official desktop app for Windows, Mac and Linux. You download it from Kindroid's own page, kindroid.ai/download. Kindroid also works in a PC browser at kindroid.ai, and has apps for iPhone and Android. Older \"Kindroid for PC\" pages that tell you to install an Android emulator are out of date. Arial AI is a different product: a sci-fi AI character that lives on your Windows desktop, talks with you by voice and remembers you.",
+    "intro": [
+      "Kindroid is an AI companion you shape yourself: its personality, its backstory and its key memories. It has long-term memory, expressive voices, video calls, group chats and selfies. For a long time it was a phone app and a website.",
+      "That changed on November 30, 2026, when Kindroid's update log announced a desktop app. Many search results have not caught up yet, so here is the current picture."
+    ],
+    "sections": [
+      {
+        "heading": "Is there a Kindroid app for Windows?",
+        "paragraphs": [
+          "Yes. Kindroid's download page offers \"Kindroid for your computer\" with a Windows download, along with versions for Mac (Apple silicon and Intel) and Linux. Kindroid describes it as Kindroid in a window of its own.",
+          "We did not find Kindroid in the Microsoft Store, so the download page on kindroid.ai is the place to get it. The page does not state a minimum Windows version."
+        ]
+      },
+      {
+        "heading": "How to get Kindroid on a PC",
+        "list": [
+          "Desktop app: go to kindroid.ai/download, choose Download for Windows, run the installer and sign in with your Kindroid account.",
+          "Browser: open kindroid.ai in Chrome, Edge or another modern browser and sign in. Nothing to install.",
+          "Either way, your Kindroids and your history come with your account, the same as on your phone."
+        ]
+      },
+      {
+        "heading": "Skip the emulator pages",
+        "paragraphs": [
+          "Many top results for \"Kindroid for PC\" still say you need an Android emulator. That advice is from before the desktop app existed. You do not need an emulator, and you should not download a \"Kindroid for PC\" installer from any site other than kindroid.ai."
+        ]
+      },
+      {
+        "heading": "What Kindroid costs",
+        "paragraphs": [
+          "Kindroid is a subscription service. New accounts get a small one-time preview: 50 messages (15 in some regions), a few selfies, some voice credits and up to 2 Kindroids. After that you need a subscription to keep sending messages.",
+          "Plans are billed for 1 month, 3 months or 1 year, and Kindroid shows the exact price for your country at checkout. Kindroid is for adults: you must be 18 or older."
+        ]
+      }
+    ],
+    "tableTitle": "Arial AI and Kindroid on a PC, side by side.",
+    "rows": [
+      {
+        "feature": "Windows app",
+        "us": true,
+        "them": true
+      },
+      {
+        "feature": "Mac and Linux apps",
+        "us": false,
+        "them": true
+      },
+      {
+        "feature": "iPhone and Android apps",
+        "us": "No (Windows app)",
+        "them": true
+      },
+      {
+        "feature": "Works in a PC browser",
+        "us": "No, it is a desktop app",
+        "them": true
+      },
+      {
+        "feature": "Talks with you by voice",
+        "us": true,
+        "them": true
+      },
+      {
+        "feature": "Remembers you between conversations",
+        "us": true,
+        "them": true
+      },
+      {
+        "feature": "Group chats with several characters",
+        "us": false,
+        "them": true
+      },
+      {
+        "feature": "The look",
+        "us": "A cinematic sci-fi interface on your desktop",
+        "them": "A chat app in its own window"
+      },
+      {
+        "feature": "Everyday things on your PC by voice",
+        "us": true,
+        "them": "Not its focus"
+      },
+      {
+        "feature": "Talks in everyday Hindi and Urdu",
+        "us": true,
+        "them": "Not stated"
+      },
+      {
+        "feature": "Price",
+        "us": "100% Free (Lifetime)",
+        "them": "Subscription after a short preview"
+      }
+    ],
+    "chooseUs": [
+      "You want your whole desktop to feel like a sci-fi film, with a character in it",
+      "You want to talk out loud in English, Hindi or Urdu",
+      "You want one character that is simply there when you open your PC",
+      "You like asking for small things by voice: an app, a song, a quick search"
+    ],
+    "chooseThem": [
+      "You want to design a companion in fine detail: backstory, memories, looks",
+      "You want video calls, selfies and group chats",
+      "You want the same companion on your phone, Mac and PC",
+      "You are an adult looking for a deep one-to-one chat companion"
+    ],
+    "verdict": "If Kindroid is what you want, you can now have it on your PC properly: get the official desktop app from kindroid.ai/download, or use the website. It is a strong, detailed companion app. Arial AI does not try to be the same thing. It is one sci-fi character that lives on your Windows desktop inside a cinematic interface, talks with you by voice in your own language, remembers you and can help with small everyday things when you ask. Pick the one that matches what you pictured.",
+    "faq": [
+      {
+        "q": "Is there a Kindroid app for Windows?",
+        "a": "Yes. As of December 2026 Kindroid offers an official desktop app for Windows, Mac and Linux on its own download page, kindroid.ai/download. Its update log announced the desktop app on November 30, 2026."
+      },
+      {
+        "q": "Do I need an emulator to use Kindroid on PC?",
+        "a": "No. Older guides recommend Android emulators, but Kindroid now has its own desktop app, and it also works in a browser at kindroid.ai."
+      },
+      {
+        "q": "Where do I download Kindroid for PC safely?",
+        "a": "Only from Kindroid itself: kindroid.ai/download. We did not find Kindroid in the Microsoft Store, and a \"Kindroid for PC\" installer from any other website is not from Kindroid."
+      },
+      {
+        "q": "Is Kindroid free?",
+        "a": "Not for regular use. New accounts get a small one-time preview, 50 messages in most regions. After that Kindroid needs a subscription. The exact price depends on your country and is shown at checkout."
+      },
+      {
+        "q": "Can I use Kindroid in a browser on my PC?",
+        "a": "Yes. Open kindroid.ai in Chrome, Edge or another modern browser and sign in."
+      },
+      {
+        "q": "How is Arial AI different from Kindroid?",
+        "a": "Kindroid is a detailed companion app that runs on phones, the web and now desktops, for adults, paid by subscription. Arial AI is a sci-fi character made only for Windows: it lives on your desktop in a cinematic interface, talks with you by voice in English, Hindi or Urdu, and can help with small everyday things when you ask. Arial AI is not affiliated with Kindroid."
+      },
+      {
+        "q": "What does Arial AI cost?",
+        "a": "The download is free. Lifetime is one payment of Free and includes your first month of Arial Remote. After that, the AI runs on your own API keys, or you can add Arial Remote from Free a month."
+      }
+    ],
+    "related": [
+      {
+        "to": "/blog/best-ai-companion-for-pc",
+        "label": "Best AI Companions for PC"
+      },
+      {
+        "to": "/compare/nomi-for-pc",
+        "label": "Nomi for PC"
+      },
+      {
+        "to": "/ai-character-for-pc",
+        "label": "The Arial Experience"
+      }
+    ]
+  }
+]
