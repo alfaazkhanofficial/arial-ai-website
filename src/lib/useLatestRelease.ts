@@ -10,9 +10,9 @@ let inflight: Promise<string> | null = null;
 async function fetchLatestVersion(): Promise<string> {
   if (cachedVersion) return cachedVersion;
   if (!inflight) {
-    inflight = apiFetch<{ success: boolean; release?: { version?: string } }>('/api/releases/latest')
+    inflight = apiFetch<{ success: boolean; latest?: { version?: string } }>('/api/releases')
       .then((res) => {
-        const ver = res.release?.version?.trim();
+        const ver = res.latest?.version?.trim();
         if (ver) {
           cachedVersion = ver;
           return ver;
