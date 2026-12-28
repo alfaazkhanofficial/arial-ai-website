@@ -173,7 +173,7 @@ export function AccountPage() {
 
   if (loading) {
     return (
-      <PageShell title="Account — Arial AI">
+      <PageShell title="Account — Arial AI" noIndex>
         <div className="container mx-auto px-6 max-w-3xl flex justify-center py-24">
           <Loader2 className="w-7 h-7 text-white/40 animate-spin" />
         </div>
@@ -183,7 +183,7 @@ export function AccountPage() {
 
   if (!account) {
     return (
-      <PageShell title="Account — Arial AI" description="Sign in or create your free Arial AI account.">
+      <PageShell title="Account — Arial AI" description="Sign in or create your free Arial AI account." noIndex>
         <div className="container mx-auto px-6 max-w-md">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
@@ -299,7 +299,7 @@ export function AccountPage() {
   }
 
   return (
-    <PageShell title="Account — Arial AI" description="Manage your Arial AI Gen 1 account and devices.">
+    <PageShell title="Account — Arial AI" description="Manage your Arial AI Gen 1 account and devices." noIndex>
       <div className="w-full max-w-[1400px] mx-auto px-6 lg:px-12 pb-12 pt-6">
         <header className="glass-card relative overflow-hidden p-8 md:p-10 mb-8 flex flex-col md:flex-row items-center md:items-start justify-between gap-6 border border-white/[0.08]">
           <div className="flex flex-col md:flex-row items-center md:items-start gap-6 relative z-10 text-center md:text-left min-w-0">

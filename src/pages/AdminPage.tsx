@@ -159,7 +159,7 @@ export function AdminPage() {
 
   if (loading) {
     return (
-      <PageShell title="Admin — Arial AI">
+      <PageShell title="Admin — Arial AI" noIndex>
         <div className="container mx-auto px-6 max-w-3xl flex justify-center py-24">
           <Loader2 className="w-7 h-7 text-white/40 animate-spin" />
         </div>
@@ -169,7 +169,7 @@ export function AdminPage() {
 
   if (!overview) {
     return (
-      <PageShell title="Admin Sign In — Arial AI" description="Administrator console for Alfaaz Khan.">
+      <PageShell title="Admin Sign In — Arial AI" description="Administrator console for Alfaaz Khan." noIndex>
         <div className="container mx-auto px-6 max-w-md">
           <motion.div
             initial={{ opacity: 0, y: 16 }}
@@ -237,7 +237,7 @@ export function AdminPage() {
   ];
 
   return (
-    <PageShell title="Admin Dashboard — Arial AI">
+    <PageShell title="Admin Dashboard — Arial AI" noIndex>
       <div className="w-full max-w-[1400px] mx-auto px-6 lg:px-12 pb-16">
         <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
           <div>

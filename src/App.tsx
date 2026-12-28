@@ -30,6 +30,19 @@ function RouteTracker() {
   const { pathname, hash } = useLocation();
 
   useEffect(() => {
+    if (pathname === '/') {
+      document.title = 'Arial AI — The AI Character That Lives in Your PC (Gen 1)';
+      const canonical = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
+      if (canonical) canonical.href = 'https://arialai.vercel.app/';
+      const robots = document.querySelector('meta[name="robots"]') as HTMLMetaElement | null;
+      if (robots) robots.content = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+      const desc = document.querySelector('meta[name="description"]') as HTMLMetaElement | null;
+      if (desc) {
+        desc.content =
+          'Arial AI is a free AI character that lives inside your Windows PC. Built by Alfaaz Khan (@TezBuilds). It talks with you, remembers you, and turns your desktop into a cinematic sci-fi world.';
+      }
+    }
+
     if (hash) {
       const target = document.getElementById(hash.slice(1));
       if (target) {

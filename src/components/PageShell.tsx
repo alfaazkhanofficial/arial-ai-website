@@ -86,17 +86,55 @@ export function PageHeader({
   );
 }
 
+function upsertMeta(attr: 'name' | 'property', key: string, content: string) {
+  let el = document.querySelector(`meta[${attr}="${key}"]`) as HTMLMetaElement | null;
+  if (!el) {
+    el = document.createElement('meta');
+    el.setAttribute(attr, key);
+    document.head.appendChild(el);
+  }
+  el.setAttribute('content', content);
+}
+
 export function PageShell({
   title,
+  description,
+  noIndex = false,
   children,
 }: {
   title?: string;
   description?: string;
+  noIndex?: boolean;
   children: React.ReactNode;
 }) {
   useEffect(() => {
-    if (title) document.title = title;
-  }, [title]);
+    if (title) {
+      document.title = title;
+      upsertMeta('property', 'og:title', title);
+      upsertMeta('name', 'twitter:title', title);
+    }
+    if (description) {
+      upsertMeta('name', 'description', description);
+      upsertMeta('property', 'og:description', description);
+      upsertMeta('name', 'twitter:description', description);
+    }
+    const canonicalUrl = `https://arialai.vercel.app${window.location.pathname}`;
+    let canonical = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.rel = 'canonical';
+      document.head.appendChild(canonical);
+    }
+    canonical.href = canonicalUrl;
+    upsertMeta('property', 'og:url', canonicalUrl);
+    upsertMeta(
+      'name',
+      'robots',
+      noIndex
+        ? 'noindex, nofollow'
+        : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
+    );
+  }, [title, description, noIndex]);
 
   return (
     <div className="min-h-screen text-white selection:bg-accent-500 selection:text-black">
