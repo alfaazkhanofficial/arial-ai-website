@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowRight, ChevronRight, Menu, X } from 'lucide-react';
 import { SmartImage } from './SmartImage';
+import { apiFetch, getAuthToken } from '../lib/api';
 
 interface NavItem {
   name: string;
@@ -35,8 +36,43 @@ const MOBILE_SECONDARY_NAV: NavItem[] = [
 export function Navbar() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [user, setUser] = useState<{ name: string; email: string } | null>(null);
   const location = useLocation();
   const navigate = useNavigate();
+
+  useEffect(() => {
+    let active = true;
+    const syncAuth = async () => {
+      const token = getAuthToken();
+      if (!token) {
+        if (active) setUser(null);
+        return;
+      }
+      try {
+        const res = await apiFetch<{ success: boolean; account?: { name?: string; email?: string } }>('/api/account/me');
+        if (active && res.account) {
+          setUser({
+            name: res.account.name || '',
+            email: res.account.email || '',
+          });
+        }
+      } catch {
+        if (active) setUser(null);
+      }
+    };
+
+    syncAuth();
+    const onAuthChange = () => {
+      syncAuth();
+    };
+    window.addEventListener('arial-auth-change', onAuthChange);
+    window.addEventListener('storage', onAuthChange);
+    return () => {
+      active = false;
+      window.removeEventListener('arial-auth-change', onAuthChange);
+      window.removeEventListener('storage', onAuthChange);
+    };
+  }, []);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
@@ -121,12 +157,23 @@ export function Navbar() {
         </div>
 
         <div className="flex items-center gap-2 md:gap-3 shrink-0">
-          <Link
-            to="/account"
-            className="block text-gray-400 hover:text-white text-[12px] sm:text-[13px] font-semibold tracking-tight transition-colors duration-300 px-1 whitespace-nowrap"
-          >
-            Sign in
-          </Link>
+          {user ? (
+            <Link
+              to="/account"
+              title={user.name || user.email || 'Account'}
+              aria-label={`Account (${user.name || user.email || 'Signed in'})`}
+              className="group relative w-8 h-8 md:w-9 md:h-9 rounded-full bg-gradient-to-br from-sky-400/20 via-cyan-500/15 to-blue-600/25 border border-cyan-400/35 text-white font-bold text-xs md:text-[13px] flex items-center justify-center shadow-[0_0_18px_-4px_rgba(34,211,238,0.45)] hover:border-cyan-300/70 hover:shadow-[0_0_22px_-2px_rgba(34,211,238,0.65)] hover:scale-105 active:scale-95 transition-all duration-300 shrink-0"
+            >
+              {(user.name?.trim()?.[0] || user.email?.trim()?.[0] || 'A').toUpperCase()}
+            </Link>
+          ) : (
+            <Link
+              to="/account"
+              className="block text-gray-400 hover:text-white text-[12px] sm:text-[13px] font-semibold tracking-tight transition-colors duration-300 px-1 whitespace-nowrap"
+            >
+              Sign in
+            </Link>
+          )}
           <Link
             to="/download"
             className="group relative flex items-center gap-2 px-4 py-2 md:px-5 md:py-2.5 rounded-full bg-white text-black font-bold text-[12px] md:text-[13px] tracking-tight transition-all duration-300 hover:bg-gray-100 hover:shadow-[0_8px_30px_-8px_rgba(255,255,255,0.45)] active:scale-95 whitespace-nowrap"

@@ -12,6 +12,9 @@ export function setAuthToken(token: string | null) {
   try {
     if (token) localStorage.setItem(TOKEN_KEY, token);
     else localStorage.removeItem(TOKEN_KEY);
+    if (typeof window !== 'undefined') {
+      window.dispatchEvent(new CustomEvent('arial-auth-change'));
+    }
   } catch {
     // ignore storage errors
   }
