@@ -40,10 +40,10 @@ const INSTALL_STEPS = [
   },
 ];
 
-const DOWNLOAD_FAQS = [
+const buildDownloadFaqs = (version: string) => [
   {
     q: 'Is Arial AI free to download and use?',
-    a: 'Yes! Arial AI Gen 1 (v3.1.27) is 100% free. Download the official installer directly here or from github.com/alfaazkhanofficial/arial.',
+    a: `Yes! Arial AI Gen 1 (v${version}) is 100% free. Download the official installer directly here or from github.com/alfaazkhanofficial/arial.`,
   },
   {
     q: 'Is there an Android APK or iPhone app?',
@@ -293,7 +293,7 @@ export function DownloadPage() {
       </section>
 
       <div className="pb-12">
-        <SubpageFaq items={DOWNLOAD_FAQS} title="Download questions, answered." eyebrow="FAQ" />
+        <SubpageFaq items={buildDownloadFaqs(release.version)} title="Download questions, answered." eyebrow="FAQ" />
       </div>
     </PageShell>
   );

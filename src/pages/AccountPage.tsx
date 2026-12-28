@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import { PageShell } from '../components/PageShell';
 import { apiFetch, getAuthToken, setAuthToken } from '../lib/api';
+import { useLatestVersion } from '../lib/useLatestRelease';
 
 interface LicenseItem {
   id: number;
@@ -54,6 +55,7 @@ function formatDate(iso?: string | null) {
 }
 
 export function AccountPage() {
+  const latestVersion = useLatestVersion();
   const [mode, setMode] = useState<'login' | 'register'>('login');
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
@@ -354,7 +356,7 @@ export function AccountPage() {
                   Arial AI Gen 1 (Free)
                 </h2>
                 <span className="tag-subtle">
-                  <Sparkles className="w-3 h-3 text-[#d4a853]" /> v3.1.27
+                  <Sparkles className="w-3 h-3 text-[#d4a853]" /> v{latestVersion}
                 </span>
               </div>
               <p className="text-body-secondary text-sm mb-7 max-w-2xl">

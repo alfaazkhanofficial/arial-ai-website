@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, BookOpen, ChevronRight, Download, HelpCircle, MessageSquarePlus, Sparkles, Youtube } from 'lucide-react';
 import { PageHeader, PageShell } from '../components/PageShell';
+import { useLatestVersion } from '../lib/useLatestRelease';
 
 const FADE_UP = {
   initial: { opacity: 0, y: 24 },
@@ -32,6 +33,12 @@ const SELF_HELP = [
 ];
 
 export function ContactPage() {
+  const latestVersion = useLatestVersion();
+  const selfHelp = SELF_HELP.map((item) =>
+    item.to === '/download'
+      ? { ...item, desc: `Get the latest v${latestVersion} Windows installer from GitHub.` }
+      : item
+  );
   return (
     <PageShell
       title="Support & Community — Arial AI (@TezBuilds)"
@@ -112,7 +119,7 @@ export function ContactPage() {
             Most setup questions are already answered in detail.
           </p>
           <div className="space-y-3">
-            {SELF_HELP.map((item) => (
+            {selfHelp.map((item) => (
               <Link
                 key={item.title}
                 to={item.to}

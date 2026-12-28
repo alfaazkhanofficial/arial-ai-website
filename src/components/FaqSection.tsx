@@ -1,20 +1,22 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Plus } from 'lucide-react';
+import { useLatestVersion } from '../lib/useLatestRelease';
 
 interface FaqItem {
   q: string;
   a: React.ReactNode;
 }
 
-const FAQS: FaqItem[] = [
+function buildFaqs(latestVersion: string): FaqItem[] {
+  return [
   {
     q: 'What is Arial AI?',
     a: 'Arial AI is an AI character that lives inside your Windows PC. Built by Alfaaz Khan, it talks with you in a natural voice, remembers you, and helps with everyday tasks on your computer — all inside a cinematic sci-fi interface.',
   },
   {
     q: 'Is Arial AI free?',
-    a: 'Yes! Arial AI Gen 1 (v3.1.27) is 100% free to download and use from github.com/alfaazkhanofficial/arial. You connect your own AI provider API keys directly in Settings.',
+    a: `Yes! Arial AI Gen 1 (v${latestVersion}) is 100% free to download and use from github.com/alfaazkhanofficial/arial. You connect your own AI provider API keys directly in Settings.`,
   },
   {
     q: 'Does Arial AI work on Mac or phone?',
@@ -45,10 +47,13 @@ const FAQS: FaqItem[] = [
     q: 'What are the system requirements?',
     a: 'Windows 10 or Windows 11 (64-bit), 8 GB RAM recommended, 2 GB free disk space, an internet connection, and a microphone.',
   },
-];
+  ];
+}
 
 export function FaqSection({ className = '' }: { className?: string }) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const latestVersion = useLatestVersion();
+  const FAQS = buildFaqs(latestVersion);
 
   return (
     <section

@@ -1,24 +1,7 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, Check, Infinity as InfinityIcon, Smartphone, Sparkles } from 'lucide-react';
-
-const FREE_ITEMS = [
-  {
-    label: 'What you get',
-    items: [
-      'Arial AI Gen 1 (v3.1.27) for Windows 10 & 11',
-      'Memory, Skills, Character, Visual Hub & Agent Hub',
-      'All future Gen 1 updates via GitHub Releases',
-    ],
-  },
-  {
-    label: 'Companion & Control',
-    items: [
-      'Connect your own API keys — zero limits from us',
-      'Arial Remote included to call & message from your phone',
-    ],
-  },
-];
+import { useLatestVersion } from '../lib/useLatestRelease';
 
 export function PricingSection({
   isSubpage = false,
@@ -27,10 +10,29 @@ export function PricingSection({
   view?: 'lifetime' | 'cloud' | 'remote';
 }) {
   const HeadingTag = isSubpage ? motion.h1 : motion.h2;
+  const latestVersion = useLatestVersion();
+
+  const FREE_ITEMS = [
+    {
+      label: 'What you get',
+      items: [
+        `Arial AI Gen 1 (v${latestVersion}) for Windows 10 & 11`,
+        'Memory, Skills, Character, Visual Hub & Agent Hub',
+        'All future Gen 1 updates via GitHub Releases',
+      ],
+    },
+    {
+      label: 'Companion & Control',
+      items: [
+        'Connect your own API keys — zero limits from us',
+        'Arial Remote included to call & message from your phone',
+      ],
+    },
+  ];
 
   const specs = [
     { label: 'Edition', value: 'Arial AI Gen 1' },
-    { label: 'Version', value: '3.1.27' },
+    { label: 'Version', value: latestVersion },
     { label: 'Cost', value: '100% Free' },
   ];
 
@@ -94,7 +96,7 @@ export function PricingSection({
                     <span className="text-6xl sm:text-[5.5rem] leading-[0.85] font-bold text-white tracking-tighter whitespace-nowrap">
                       Free
                     </span>
-                    <span className="text-base sm:text-lg text-gray-400 font-medium">v3.1.27</span>
+                    <span className="text-base sm:text-lg text-gray-400 font-medium">v{latestVersion}</span>
                   </div>
 
                   <p className="mt-4 sm:mt-5 inline-flex items-center gap-2 text-[15px] font-semibold text-gray-200">

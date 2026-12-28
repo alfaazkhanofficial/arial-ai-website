@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { ArrowRight, Code2, Cpu, Globe, Heart, Sparkles, User, Youtube, Zap } from 'lucide-react';
 import { PageHeader, PageShell } from '../components/PageShell';
 import { SmartImage } from '../components/SmartImage';
+import { useLatestVersion } from '../lib/useLatestRelease';
 
 const FADE_UP = {
   initial: { opacity: 0, y: 24 },
@@ -24,6 +25,7 @@ const FOUNDER_BADGES = [
 ];
 
 export function AboutPage() {
+  const latestVersion = useLatestVersion();
   return (
     <PageShell
       title="About Arial AI — Built by Alfaaz Khan (@TezBuilds)"
@@ -124,7 +126,7 @@ export function AboutPage() {
             This isn’t just an app. It’s the upgrade your imagination has been waiting for.
           </h2>
           <p className="text-body-secondary text-sm md:text-base mb-8">
-            Free for Windows 10 &amp; 11. Gen 1 (v3.1.27).
+            Free for Windows 10 &amp; 11. Gen 1 (v{latestVersion}).
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link to="/download" className="btn-pill btn-pill-primary">

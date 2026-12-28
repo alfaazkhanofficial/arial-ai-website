@@ -5,8 +5,10 @@ import { PricingSection } from '../components/PricingSection';
 import { FaqSection } from '../components/FaqSection';
 import { PageHeader, PageShell } from '../components/PageShell';
 import { SmartImage } from '../components/SmartImage';
+import { useLatestVersion } from '../lib/useLatestRelease';
 
 export function PricingPage({ view = 'lifetime' }: { view?: 'lifetime' | 'cloud' | 'remote' }) {
+  const latestVersion = useLatestVersion();
   if (view === 'cloud' || view === 'remote') {
     return (
       <PageShell
@@ -110,7 +112,7 @@ export function PricingPage({ view = 'lifetime' }: { view?: 'lifetime' | 'cloud'
               <Sparkles className="w-3 h-3" /> Desktop + Mobile
             </span>
             <h2 className="headline-section text-3xl md:text-4xl mb-4">
-              Built for Arial AI Gen 1 (v3.1.27)
+              Built for Arial AI Gen 1 (v{latestVersion})
             </h2>
             <p className="text-body-secondary text-sm md:text-base max-w-xl mx-auto mb-8">
               Install Arial AI on your Windows PC first, then open Arial Remote on your phone.

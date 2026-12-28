@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import { PageShell } from '../components/PageShell';
 import { apiFetch, getAuthToken, setAuthToken } from '../lib/api';
+import { notifyLatestReleaseChanged } from '../lib/useLatestRelease';
 
 interface AdminStats {
   totalDownloads: number;
@@ -134,6 +135,7 @@ export function AdminPage() {
       setTitle('');
       setSummary('');
       setReleaseMsg('Release published successfully.');
+      notifyLatestReleaseChanged();
       await loadOverview();
     } catch (err) {
       setReleaseMsg(err instanceof Error ? err.message : 'Failed to create release.');
@@ -145,6 +147,7 @@ export function AdminPage() {
   const handleDeleteRelease = async (id: number) => {
     try {
       await apiFetch(`/api/admin/releases/${id}`, { method: 'DELETE' });
+      notifyLatestReleaseChanged();
       await loadOverview();
     } catch {
       // ignore

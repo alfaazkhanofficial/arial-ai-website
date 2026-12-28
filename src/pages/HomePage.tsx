@@ -10,6 +10,7 @@ import { YourWorldSection } from '../components/YourWorldSection';
 import { PricingSection } from '../components/PricingSection';
 import { FaqSection } from '../components/FaqSection';
 import { SpaceBackground } from '../components/SpaceBackground';
+import { useLatestVersion } from '../lib/useLatestRelease';
 
 function HeroSection() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -140,6 +141,7 @@ function TwinkleStars() {
 }
 
 function InterfaceShowcase() {
+  const latestVersion = useLatestVersion();
   const wrapRef = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
     target: wrapRef,
@@ -182,7 +184,7 @@ function InterfaceShowcase() {
         </div>
       </motion.div>
       <p className="mx-auto mt-6 max-w-md px-4 text-center text-[11px] font-medium tracking-wide text-gray-500 md:text-[12px]">
-        A real screenshot from Arial 3.1.27 (Gen 1). Choose your character and her look inside the app.
+        A real screenshot from Arial {latestVersion} (Gen 1). Choose your character and her look inside the app.
       </p>
     </div>
   );
