@@ -63,9 +63,7 @@ export function AdminPage() {
   const [releaseDate, setReleaseDate] = useState('');
   const [title, setTitle] = useState('');
   const [summary, setSummary] = useState('');
-  const [downloadUrl, setDownloadUrl] = useState(
-    'https://github.com/alfaazkhanofficial/arial/releases/latest/download/Arial-AI-Setup.exe'
-  );
+  const [downloadUrl, setDownloadUrl] = useState('');
   const [size, setSize] = useState('429MB');
   const [platform, setPlatform] = useState('Windows 10/11 x64');
   const [isLatest, setIsLatest] = useState(true);
@@ -312,7 +310,7 @@ export function AdminPage() {
                 type="url"
                 value={downloadUrl}
                 onChange={(e) => setDownloadUrl(e.target.value)}
-                placeholder="Installer URL"
+                placeholder="Installer URL (e.g. https://github.com/alfaazkhanofficial/Arial/releases/latest/download/ARIAL-Setup-3.1.28.exe)"
                 className="w-full rounded-xl border border-white/15 bg-black/40 px-3.5 py-2.5 text-xs font-mono text-white placeholder:text-white/30"
               />
               <div className="grid grid-cols-2 gap-3">

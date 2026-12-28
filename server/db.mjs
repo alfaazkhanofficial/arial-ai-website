@@ -89,7 +89,15 @@ function normalizeState(raw) {
     users: Array.isArray(raw.users) ? raw.users : base.users,
     licenses: Array.isArray(raw.licenses) ? raw.licenses : base.licenses,
     devices: Array.isArray(raw.devices) ? raw.devices : [],
-    releases: Array.isArray(raw.releases) ? raw.releases : base.releases,
+    releases: Array.isArray(raw.releases)
+      ? raw.releases.map((r) => {
+          if (typeof r.download_url === 'string' && r.download_url.includes('https://', 8)) {
+            const match = r.download_url.match(/https:\/\/[^\s]+?\.exe/i);
+            if (match) return { ...r, download_url: match[0] };
+          }
+          return r;
+        })
+      : base.releases,
     downloads: Array.isArray(raw.downloads) ? raw.downloads : [],
     page_visits: Array.isArray(raw.page_visits) ? raw.page_visits : [],
   };

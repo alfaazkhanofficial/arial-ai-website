@@ -1,5 +1,4 @@
 import crypto from 'node:crypto';
-import { Readable } from 'node:stream';
 import express from 'express';
 import { hashPassword, mutateState, readState, storageMode, verifyPassword } from './db.mjs';
 import { requireAdmin, requireAuth, signToken } from './auth.mjs';
@@ -50,38 +49,15 @@ app.get('/api/releases', async (_req, res) => {
   });
 });
 
-// Direct installer download stream (no page redirect)
+// Direct installer download (302 to GitHub CDN so large .exe installers never hit serverless limits)
 app.get('/api/download/latest', async (_req, res) => {
   const state = await readState();
   const releases = sortReleases(state.releases);
   const latest = releases.find((r) => Number(r.is_latest) === 1) || releases[0] || null;
-  const version = latest?.version || '3.1.27';
   const targetUrl =
     latest?.download_url ||
-    'https://github.com/alfaazkhanofficial/arial/releases/latest/download/Arial-AI-Setup.exe';
-  const filename = `Arial-AI-Setup-${version}.exe`;
-
-  try {
-    const upstream = await fetch(targetUrl, { redirect: 'follow' });
-    if (!upstream.ok || !upstream.body) {
-      return res.status(502).json({
-        success: false,
-        error: `Installer not yet reachable at ${targetUrl} (HTTP ${upstream.status}).`,
-      });
-    }
-
-    res.setHeader('Content-Type', 'application/octet-stream');
-    res.setHeader('Content-Disposition', `attachment; filename="${filename}"`);
-    const contentLength = upstream.headers.get('content-length');
-    if (contentLength) res.setHeader('Content-Length', contentLength);
-
-    Readable.fromWeb(upstream.body).pipe(res);
-  } catch (err) {
-    res.status(502).json({
-      success: false,
-      error: err instanceof Error ? err.message : 'Download stream failed.',
-    });
-  }
+    'https://github.com/alfaazkhanofficial/Arial/releases/latest/download/ARIAL-Setup-3.1.28.exe';
+  res.redirect(302, targetUrl);
 });
 
 // Track real installer download
@@ -428,6 +404,21 @@ app.post('/api/admin/releases', requireAdmin, async (req, res) => {
     return res.status(400).json({
       success: false,
       error: 'Version, title, and summary are required.',
+    });
+  }
+
+  try {
+    const parsed = new URL(downloadUrl);
+    if (!['http:', 'https:'].includes(parsed.protocol) || parsed.pathname.includes('http://') || parsed.pathname.includes('https://')) {
+      return res.status(400).json({
+        success: false,
+        error: 'Installer URL is invalid. Please paste a single clean https:// URL.',
+      });
+    }
+  } catch {
+    return res.status(400).json({
+      success: false,
+      error: 'Installer URL is invalid. Please paste a valid https:// URL.',
     });
   }
 
