@@ -142,7 +142,7 @@ export function DownloadPage() {
           <div className="flex justify-center mb-6">
             <div className="w-16 h-16 rounded-2xl bg-white/[0.04] border border-white/10 flex items-center justify-center">
               <SmartImage
-                src="/logo-mark.webp"
+                src="/arial-logo.png"
                 alt="Arial AI logo"
                 priority
                 sizes="48px"

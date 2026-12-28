@@ -90,7 +90,7 @@ export function Navbar() {
         <div className="flex items-center shrink-0">
           <Link to="/" className="flex items-center gap-2.5 group" aria-label="Arial AI — Home">
             <SmartImage
-              src="/logo-mark.webp"
+              src="/arial-logo.png"
               alt="Arial AI logo"
               priority
               sizes="32px"

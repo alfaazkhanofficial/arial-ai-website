@@ -650,7 +650,7 @@ export function BlogPostPage({ forcedSlug }: { forcedSlug?: string }) {
               className="flex flex-col sm:flex-row items-start gap-6 rounded-[1.75rem] border border-white/[0.08] bg-white/[0.025] p-7 md:p-8 mt-16"
             >
               <SmartImage
-                src="/logo-mark.webp"
+                src="/arial-logo.png"
                 alt="Arial AI logo"
                 sizes="56px"
                 className="w-14 h-14 object-contain"

@@ -137,7 +137,7 @@ export function Footer() {
             <div className="md:col-span-4">
               <Link to="/" className="flex items-center gap-3 mb-5 group">
                 <SmartImage
-                  src="/logo-mark.webp"
+                  src="/arial-logo.png"
                   alt="Arial AI logo"
                   sizes="32px"
                   className="w-8 h-8 object-contain group-hover:scale-110 transition-transform duration-300"

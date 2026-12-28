@@ -9,7 +9,7 @@ interface ImageEntry {
 }
 
 export const IMAGE_MANIFEST: Record<string, ImageEntry> = {
-  '/logo-mark.webp': { width: 128, height: 128, widths: [], fullWidth: 128 },
+  '/arial-logo.png': { width: 512, height: 512, widths: [], fullWidth: 512 },
   '/tezbuilds-logo.jpg': { width: 900, height: 900, widths: [], fullWidth: 900 },
   '/arial-interface-real.jpg': { width: 1920, height: 1004, widths: [], fullWidth: 1920 },
   '/arial-remote-real.png': { width: 390, height: 844, widths: [], fullWidth: 390 },
