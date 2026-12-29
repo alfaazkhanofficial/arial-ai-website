@@ -54,7 +54,7 @@ export function ReleasesPage() {
         }
         title={
           <>
-            Version Repository.
+            Version Repository.{' '}
             <br className="hidden sm:block" />
             <span className="text-transparent bg-clip-text bg-gradient-to-b from-white to-white/40">
               Every build we ship.

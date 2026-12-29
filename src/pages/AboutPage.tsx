@@ -39,7 +39,7 @@ export function AboutPage() {
         }
         title={
           <>
-            We don’t build assistants.
+            We don’t build assistants.{' '}
             <br className="hidden sm:block" />
             <span className="text-transparent bg-clip-text bg-gradient-to-b from-white to-white/40">
               We build experiences.

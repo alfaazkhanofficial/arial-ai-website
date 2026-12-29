@@ -23,7 +23,7 @@ export function PricingPage({ view = 'lifetime' }: { view?: 'lifetime' | 'cloud'
           }
           title={
             <>
-              Your PC character,
+              Your PC character,{' '}
               <br className="hidden sm:block" />
               <span className="text-transparent bg-clip-text bg-gradient-to-b from-white to-white/40">
                 from your phone.

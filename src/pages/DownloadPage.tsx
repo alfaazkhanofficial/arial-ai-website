@@ -122,7 +122,7 @@ export function DownloadPage() {
         }
         title={
           <>
-            Download Arial AI
+            Download Arial AI{' '}
             <br className="hidden sm:block" />
             <span className="text-transparent bg-clip-text bg-gradient-to-b from-white to-white/40">
               for your Windows PC.
@@ -151,11 +151,11 @@ export function DownloadPage() {
             </div>
           </div>
 
-          <div className="inline-flex bg-white/[0.03] border border-white/10 rounded-full p-1 mb-8">
+          <div className="inline-flex max-w-full flex-wrap justify-center bg-white/[0.03] border border-white/10 rounded-full p-1 mb-8">
             <button
               type="button"
               onClick={() => setOs('windows')}
-              className={`px-6 py-2 rounded-full text-xs font-semibold tracking-wider uppercase transition-all ${
+              className={`px-4 sm:px-6 py-2 rounded-full text-xs font-semibold tracking-wider uppercase transition-all ${
                 os === 'windows' ? 'bg-white text-black shadow' : 'text-gray-400 hover:text-white'
               }`}
             >
@@ -164,7 +164,7 @@ export function DownloadPage() {
             <button
               type="button"
               onClick={() => setOs('macos')}
-              className={`px-6 py-2 rounded-full text-xs font-semibold tracking-wider uppercase transition-all flex items-center gap-2 ${
+              className={`px-4 sm:px-6 py-2 rounded-full text-xs font-semibold tracking-wider uppercase transition-all flex items-center gap-2 ${
                 os === 'macos' ? 'bg-white text-black shadow' : 'text-gray-400 hover:text-white'
               }`}
             >
@@ -180,7 +180,7 @@ export function DownloadPage() {
               <button
                 type="button"
                 onClick={handleDirectDownload}
-                className="btn-pill btn-pill-primary !px-9 !py-4 !text-base mx-auto"
+                className="btn-pill btn-pill-primary max-w-full !px-5 sm:!px-9 !py-3.5 sm:!py-4 !text-sm sm:!text-base mx-auto !whitespace-normal text-center"
               >
                 <Download className="w-5 h-5" />
                 {downloading ? `Downloading v${release.version}…` : `Get to the Future · Download v${release.version}`}
