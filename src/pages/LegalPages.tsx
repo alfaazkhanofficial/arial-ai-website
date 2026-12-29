@@ -266,7 +266,7 @@ export function TermsPage() {
         <LegalParagraph>
           Arial AI is designed and sold as an experience first: an AI character with a voice and a personality, inside a futuristic desktop interface. It can help with everyday things on your computer, but that help supports the experience — it is not what the product is built or sold for. To ensure you have the right expectations before purchasing, the product&apos;s sweet spot and limitations are clearly defined below.
         </LegalParagraph>
-        <div className="my-6 overflow-hidden rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-1)]">
+        <div className="my-6 overflow-x-auto rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-1)]">
           <table className="w-full text-left text-[0.9rem] text-[var(--text-secondary)]">
             <thead>
               <tr className="border-b border-[var(--border-subtle)] bg-white/[0.02]">
