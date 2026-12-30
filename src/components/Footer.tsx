@@ -36,7 +36,7 @@ const FOOTER_COLUMNS: Array<{ heading: string; links: FooterLink[] }> = [
       { label: 'Use Cases', to: '/use-cases' },
       { label: 'Compare', to: '/compare' },
       { label: 'Copilot Alternative', to: '/compare/copilot-alternative' },
-      { label: 'Cortana Replacement', to: '/compare/stonic-ai-vs-cortana' },
+      { label: 'Cortana Replacement', to: '/compare/arial-ai-vs-cortana' },
       { label: 'Urdu / Hindi', to: '/ai-assistant-urdu-hindi' },
     ],
   },
