@@ -161,7 +161,7 @@ export function ReleasesPage() {
 
                       <div className="shrink-0 flex flex-col gap-3 md:items-end">
                         <a
-                          href="/api/download/latest"
+                          href={`/api/download/${encodeURIComponent(b.version)}`}
                           download={`Arial-AI-Setup-${b.version}.exe`}
                           onClick={() => trackDownload(b.version)}
                           className={`btn-pill text-xs ${

@@ -60,6 +60,27 @@ app.get('/api/download/latest', async (_req, res) => {
   res.redirect(302, targetUrl);
 });
 
+app.get('/api/download/:version', async (req, res) => {
+  const requested = String(req.params.version || '').trim().replace(/^v/i, '');
+  const state = await readState();
+  const releases = sortReleases(state.releases);
+  if (!requested || requested.toLowerCase() === 'latest') {
+    const latest = releases.find((r) => Number(r.is_latest) === 1) || releases[0] || null;
+    const targetUrl =
+      latest?.download_url ||
+      'https://github.com/alfaazkhanofficial/Arial/releases/latest/download/ARIAL-Setup-3.1.28.exe';
+    return res.redirect(302, targetUrl);
+  }
+  const match = releases.find((r) => String(r.version || '').trim().replace(/^v/i, '') === requested);
+  if (!match || !match.download_url) {
+    return res.status(404).json({
+      success: false,
+      error: `Installer not found for release v${requested}`,
+    });
+  }
+  return res.redirect(302, match.download_url);
+});
+
 // Track real installer download
 app.post('/api/downloads/track', async (req, res) => {
   const version = String(req.body?.version || '3.1.27').trim().slice(0, 32);
